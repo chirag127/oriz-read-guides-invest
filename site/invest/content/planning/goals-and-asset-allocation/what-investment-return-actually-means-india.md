@@ -1,0 +1,180 @@
+---
+title: "What an investment return actually is: four return lanes, volatility drag and the three deductions"
+description: "Why '12% return' can mean four completely different claims — historical realised, contractual, model-estimated or speculative — plus total return vs price return, arithmetic vs geometric averages, window selection, SEBI's mutual fund return rules, and what remains after costs, tax and inflation."
+slug: what-investment-return-actually-means-india
+hub: invest
+category: planning
+subcategory: goals-and-asset-allocation
+tags: [investment-returns, cagr, volatility-drag, total-return, real-return, sebi-ads, arithmetic-vs-geometric]
+type: supporting
+tldr: "The single number marketed as 'return' blends four different claims: what happened in a past window (historical), what a contract promises (contractual), what assumptions project (model-estimated) and what someone hopes (speculative). A real return figure needs a stated period, includes income as well as price change, and compounds rather than dividing. Volatility drags wealth below the arithmetic average: +50% followed by -50% averages 0% on paper but leaves you down 25% (-13.4% a year). Finally, costs, tax and inflation shrink the headline: in our 20-year example a 1.5% annual fee consumes a third of total gain, and a taxable 7% nominal yield turns negative in real terms at 5% inflation in the 30% slab."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf
+  - https://www.sebi.gov.in/sebi_data/commondocs/siep_h.html
+  - https://www.rbi.org.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://www.investor.gov/
+---
+
+> [!WARNING]
+> **Not investment advice**
+>
+> This post explains how investment returns are defined, quoted and reduced by costs, tax and inflation. All return paths and rupee figures are fictional illustrations chosen to show arithmetic, not market observations or forecasts. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+
+## In short
+
+- **Total return** equals price change plus all income received, over a stated period. A return without a time period or without income is incomplete.
+- **Four lanes, one word:** keep historical realised, contractual, model-estimated and speculative numbers strictly apart.
+- **Compound, do not divide:** a 44% gain over three years is **12.92% a year**, not 14.67%.
+- **Arithmetic averages overstate wealth:** +50% then -50% averages 0% per year on paper, yet Rs 100 ends at Rs 75 (**-13.40% a year**).
+- **Window choice moves the story:** the same asset can look like 4.6% a year or 19.6% a year simply by shifting the start date by one year.
+- **Three deductions stand between the ad and your pocket:** costs, taxes and inflation.
+
+For measuring your own multi-date SIP cash flows, see [XIRR, time-weighted returns and rebalancing](../../mutual-funds/cas-and-xirr/xirr-twr-portfolio-return-rebalancing-india.md). For household inflation, see [inflation and real returns in India](inflation-and-real-returns-india.md).
+
+## Total return needs three parts and a period
+
+Formally, for a starting value `V_0` (including brokerage and stamp duty), an ending value `V_T`, and cash distributions `D` received during the period:
+
+> `Total return R = (V_T + D - V_0) / V_0`
+
+If you buy units at Rs 100, receive Rs 4 in distributions and end at Rs 106, your total return is **10%**. Leave out the Rs 4 payout and price change alone says 6%. That is why SEBI requires Indian mutual fund advertisements to benchmark against the **Total Return Index (TRI)**, which includes reinvested dividends, rather than a price-only index.
+
+To convert a multi-year total return `R` over `T` years into an annual rate (CAGR), compound rather than divide:
+
+> `Annualised return = (1 + R)^(1 / T) - 1`
+
+| Total gain | Period | Misleading simple division | True compound rate (CAGR) |
+| --- | --- | --- | --- |
+| 21% | 2 years | 10.50% a year | **10.00% a year** |
+| 44% | 3 years | 14.67% a year | **12.92% a year** |
+
+Simple division always flatters, and the longer the holding period, the wider the error.
+
+## Four different quantities that all get called "return"
+
+Most poor investing decisions come from mistaking one lane for another.
+
+| Lane | What it actually claims | Test that matters | Common mistake |
+| --- | --- | --- | --- |
+| **Historical realised** | What happened to a defined group over a closed window | Window dates, survivorship bias and net-of-cost basis | Treating past returns as a forecast |
+| **Contractual** | What a binding agreement promises (FD interest, bond coupon) | Credit strength of the borrower and legal enforceability | Ignoring default, delay or call risk |
+| **Model-estimated** | What arithmetic produces from stated inputs (DCF, YTM, SIP tool) | Whether every assumption is printed beside the result | Reading a projection as a promise |
+| **Speculative** | What could happen in an upside case (tokens, early startups) | Base rate of how often participants actually earned it | Pricing hope as if it were a bond coupon |
+
+A return figure without risk is also half a sentence. Modern portfolio theory (Markowitz) and risk-adjusted ratios (such as Sharpe's reward-to-variability measure) exist because return and risk are chosen together: a higher expected return is usually payment for volatility, credit risk, leverage or illiquidity.
+
+## Arithmetic averages lie; compounding does not
+
+Suppose a fund returns **+50%** in Year 1 and **-50%** in Year 2.
+
+- **Arithmetic average:** `(+50% - 50%) / 2 = 0%`.
+- **Actual wealth on Rs 100:** `Rs 100 -> Rs 150 -> Rs 75` (a **25% loss**).
+- **Geometric (compound) return:** `(75 / 100)^(1 / 2) - 1 = -13.40% a year`.
+
+Now take a calmer example: **+30%** in Year 1 and **-10%** in Year 2.
+
+- **Arithmetic average:** **10.00%**.
+- **Geometric return:** `sqrt(1.30 x 0.90) - 1 = 8.17% a year`.
+
+The gap between arithmetic and compound growth is **volatility drag**, approximated by:
+
+> `Compound growth g ~= Arithmetic average a - (volatility^2 / 2)`
+
+At 20% annual volatility (`0.20`), `0.20^2 / 2 = 2%` of drag — turning a 10% average into roughly 8% compound wealth growth. That is why two funds with the same average yearly return do not build the same corpus if one swings wildly.
+
+### Mean, median and the outlier problem
+
+An average is a sum divided by a count, so one extreme year moves it by roughly that year's size divided by the number of years. The **median** (the middle value when the years are sorted) depends only on order, so the size of an outlier cannot move it.
+
+**Author's calculation (fictional), ten yearly returns:** 8%, 12%, -5%, 15%, 10%, 7%, 9%, 11%, -20% and 65%.
+
+| Measure | All ten years | Without the 65% year |
+| --- | --- | --- |
+| Arithmetic mean | 11.20% | 5.22% |
+| Median | 9.50% | 9.00% |
+| Compound (geometric) return | 9.53% | 4.65% |
+
+One exceptional year lifts the mean by about 6 points and more than doubles the compound return, while the median barely moves. Two further measures sit in between: a **trimmed mean** that drops the best and worst year gives 8.38%, and a **winsorised mean** that caps them at the next value (-5% and 15%) gives 7.70%.
+
+What to take from this: when a fund or product quotes a high average, ask for the median and the year-by-year figures. A large gap between mean and median means a few extreme periods drive the headline, and a short history describes the sample, not the future.
+
+## Worked example: how start dates change the headline
+
+**Author's calculation (fictional).** An asset returns **-20%** in Year 1, **+30%** in Year 2 and **+10%** in Year 3.
+
+| Window quoted | Cumulative factor | Annualised CAGR |
+| --- | --- | --- |
+| All 3 years | `0.80 x 1.30 x 1.10 = 1.144` | **4.59% a year** |
+| Last 2 years only | `1.30 x 1.10 = 1.430` | **19.58% a year** |
+
+Same asset, same ending price, no fabricated numbers — yet shifting the start date turns a dull 4.6% story into a 19.6% pitch. Under SEBI's Master Circular for Mutual Funds, scheme advertisements must show CAGR over standard **1-year, 3-year, 5-year and since-inception** periods alongside the TRI benchmark for the exact same periods so marketers cannot cherry-pick start dates.
+
+[Lumpsum & CAGR Calculator](https://oriz.in/money/lumpsum/)<!-- tool: money lumpsum desc -->: Project single-investment growth and compare post-cost compounding over 5 to 30 years.
+
+## From headline return to what you keep: three deductions
+
+Advertised figures are usually gross, nominal and pre-tax. Three deductions come off before the money reaches your household goals.
+
+1. **Costs.** Expense ratios, brokerage, advisory fees, stamp duty and exit loads are certain even when returns are not.
+   - **Author's calculation (fictional):** Rs 1,00,000 compounding for 20 years at **7.0% gross** grows to **Rs 3,86,968** (a gain of Rs 2,86,968). Deduct a **1.5%** yearly fee (net **5.5%**) and it grows to **Rs 2,91,776** (a gain of Rs 1,91,776). That 1.5% annual fee takes **Rs 95,192 — 33.2% of your entire wealth gain**. See [direct vs regular mutual fund plans](../../mutual-funds/costs-direct-vs-regular/direct-vs-regular-mutual-fund-plans.md).
+2. **Tax.** Slab rates on interest, or 20% STCG and 12.5% LTCG (above Rs 1.25 lakh) on listed equity under the Income-tax Act, 2025, plus surcharge and 4% health and education cess. The Tax hub covers computation in detail.
+3. **Inflation.** A 7% nominal return with 5% inflation is not 2% real; it is `(1.07 / 1.05) - 1 = 1.90%` real.
+   - **After tax and inflation:** for a resident in the 30% slab plus 4% cess (31.2% effective rate), a fully taxable **7.0%** interest product leaves **4.82%** after tax. At **5.0%** inflation, the real post-tax return is `(1.04816 / 1.05) - 1 = -0.18% a year` — a slow loss of buying power despite a positive bank statement.
+
+## Which measure answers which question
+
+| Measure | Question it answers | Where it misleads |
+| --- | --- | --- |
+| Arithmetic mean | Simple average of yearly figures | Overstates wealth whenever returns vary |
+| CAGR (geometric mean) | Constant rate from start value to end value | Hides path, volatility, cash flows and start-date choice |
+| Time-weighted return (TWR) | Growth of the fund independent of investor cash flows | Does not reflect when your own rupees entered |
+| XIRR (money-weighted) | Annual rate on your dated contributions and withdrawals | Confounded by deposit timing; noisy over short periods |
+| Gross nominal return | Change before costs, tax and inflation | Overstates purchasing power kept |
+
+## What a return number never tells you
+
+- **It is not a forecast.** A past return describes a closed window.
+- **It hides the bad path.** Two 12% assets can have very different drawdowns, and many investors sell at the bottom of the bumpier path.
+- **It hides the source.** Leverage, credit risk, concentration and illiquidity all raise promised returns by raising failure risk.
+- **It ignores position size.** Earning 100% on Rs 5,000 changes your life far less than earning 7% on Rs 50,00,000.
+
+## Units that get confused
+
+| Pair | The difference | Example (author's calculation) |
+| --- | --- | --- |
+| Percentage point vs percent | A rate moving from 6% to 6.5% rose 0.5 percentage points, or 8.33% in relative terms | 0.5 percentage points = 50 basis points |
+| Real vs approximate real return | Real return = (1 + nominal) / (1 + inflation) - 1 | 10% nominal at 5% inflation is 4.76% real, not 5% |
+| Balance change vs gain | A deposit raises the balance without any return | Rs 1,00,000 plus a Rs 20,000 deposit, worth Rs 1,20,000, is a 0% gain |
+| Coupon vs yield | Coupon is fixed on face value; yield depends on the price you pay | See [NCDs](../../gold-and-alternatives/bonds-and-gsecs/ncd-non-convertible-debentures-nbfc-india.md) |
+
+## India and the world
+
+SEBI's standardised 1/3/5-year and since-inception CAGR-plus-TRI format mirrors the US SEC's standardised 1/5/10-year mutual fund average annual total return rule (net of expenses) and the UK FCA's prominent warning that past performance is not a reliable indicator of future results. Across all three markets, regulated fund disclosures are tightly standardised, while unregulated pitches on social media are where cherry-picked windows and gross claims concentrate.
+
+## Six-point card for reading any return claim
+
+1. **Which lane is it?** Historical, contractual, model-estimated or speculative.
+2. **Over what exact dates, and why those dates?**
+3. **Does it include income (total return) and deduct all costs?**
+4. **What is left after my tax slab and household inflation?**
+5. **How deep was the worst drawdown along the path?**
+6. **Who is the counterparty, if the return is promised?**
+
+Related: [XIRR, time-weighted returns and rebalancing](../../mutual-funds/cas-and-xirr/xirr-twr-portfolio-return-rebalancing-india.md), [Inflation and real returns in India](inflation-and-real-returns-india.md) and [Direct vs regular mutual fund plans](../../mutual-funds/costs-direct-vs-regular/direct-vs-regular-mutual-fund-plans.md).
+
+## Sources
+
+- SEBI Master Circular for Mutual Funds (March 2026) on performance advertisement disclosures and Total Return Index (TRI) benchmarking.
+- SEBI Investor Education Portal (sebi.gov.in) and AMFI Investor Corner (amfiindia.com).
+- Reserve Bank of India (rbi.org.in) for Indian macro and rate context.
+- US SEC Investor.gov glossary on total return and standardised mutual fund performance disclosures.
+- All return paths, volatility-drag comparisons, fee-share tables and real post-tax figures are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

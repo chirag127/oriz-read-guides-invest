@@ -1,0 +1,204 @@
+---
+title: "Corporate actions in India: bonus issues, splits, rights, buybacks and demergers explained"
+description: "What happens to your shares, the price and your cost basis in a bonus issue, stock split, rights issue, buyback and demerger, the record and ex-dates, the 2026 buyback tax change, and the mistakes that cost retail investors money. Education only."
+slug: corporate-actions-bonus-split-demerger-buyback
+hub: invest
+category: stocks
+subcategory: ipos-buybacks-and-corporate-actions
+tags: [corporate-actions, bonus-issue, stock-split, rights-issue, buyback, demerger, cost-basis, record-date]
+type: supporting
+tldr: "Bonus issues and splits change the number of shares and the price in proportion, so your wealth is unchanged on the ex-date. Rights issues let you buy new shares at a discount, and ignoring them dilutes you. Buybacks let the company repurchase shares; from 1 April 2026 shareholders are taxed on buyback proceeds as capital gains again, not as deemed dividends. Demergers split one company into two, and you must split your original cost between them using the ratio the company announces."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/
+  - https://www.nseindia.com/companies-listing/corporate-filings-actions
+  - https://www.bseindia.com/corporates/corporate_act.aspx
+  - https://www.incometaxindia.gov.in/
+  - https://www.deloitte.com/content/dam/assets-zone1/in/en/docs/services/tax/2026/in-tax-booklet-india-budget-2026.pdf
+  - https://www.sec.gov/
+---
+
+> [!WARNING]
+> **Education only, not investment or tax advice**
+>
+> This post explains corporate action mechanics with made-up numbers. It does not recommend any company and is not tax advice. The Tax hub owns the computation rules. The author, Chirag Singhal, is not a SEBI-registered investment adviser or a chartered accountant. Last checked on 11 December 2026.
+
+## In short
+
+- **Bonus** and **split**: more shares, lower price, same total value. Nothing is "free".
+- **Rights issue**: a chance to buy new shares at a discount. Subscribe, sell the rights entitlement, or accept dilution.
+- **Buyback**: the company buys back shares. From **1 April 2026**, shareholders are taxed on buyback proceeds as **capital gains** (from October 2024 to March 2026 they were taxed as deemed dividends).
+- **Demerger**: one company becomes two. Split your original cost between them in the announced ratio.
+- The **record date** decides who is entitled. Because of T+1 settlement, you must buy at least one trading day before the record date.
+
+This post is part of the [Indian stock market guide](../demat-brokers-and-protection/stock-market-india-guide.md).
+
+## The dates that matter
+
+| Date | Meaning |
+| --- | --- |
+| Announcement date | The board approves and the company informs the exchange |
+| Ex-date | The first day the share trades without the benefit; the price adjusts |
+| Record date | The company checks who holds shares in demat records |
+| Credit or payment date | New shares or money reach eligible holders |
+
+With T+1 settlement, the ex-date and record date are usually the same day. To be on the register, you must have bought by the trading day before.
+
+## Bonus issues
+
+A 1:1 bonus gives one extra share for each share you hold. The company moves money from reserves to share capital; no cash enters or leaves.
+
+| | Before | After (1:1 bonus) |
+| --- | --- | --- |
+| Shares you hold | 100 | 200 |
+| Price per share | Rs 900 | about Rs 450 |
+| Value | Rs 90,000 | about Rs 90,000 |
+
+**Cost basis:** under Indian tax rules, bonus shares are generally treated as acquired at zero cost on the allotment date, and your original shares keep their original cost and date. Selling the bonus shares soon after allotment can create a short-term gain on the full sale value. The Tax hub explains the details and any loss-limiting rules.
+
+## Stock splits
+
+A split reduces the face value per share, for example from Rs 10 to Rs 1, giving 10 new shares for each old one. Price falls tenfold; value is unchanged. For tax, the original cost is spread across the new shares and the holding period continues from the original purchase.
+
+Companies split to make shares more affordable per unit. It changes nothing about the business.
+
+### Restate every per-share number after a bonus or split
+
+The value of your holding does not change, but every figure quoted per share does. If you compare old and new numbers without adjusting, you will see a false fall.
+
+**Author's calculation (fictional), 1:1 bonus:**
+
+| Per-share figure | Before | After, restated |
+| --- | --- | --- |
+| Earnings per share (EPS) | Rs 45 | Rs 22.50 |
+| Dividend per share | Rs 10 | Rs 5 |
+| Your average buy price | Rs 600 | Rs 300 (cost spread for analysis only; tax rules differ, see above) |
+| A target or stop price you wrote down | Rs 1,200 | Rs 600 |
+| Price-to-earnings ratio | 20x | 20x (unchanged) |
+
+Exchanges and most data sites adjust historical price charts for bonuses and splits, but your own spreadsheet, old research notes and price alerts are not adjusted for you. A bonus is also not a dividend: no cash leaves the company and no return is created. Any price rise after the announcement is the market's reaction, not a product of the bonus itself.
+
+## Rights issues
+
+A rights issue offers existing holders new shares at a set price, usually below the market price, in a fixed ratio.
+
+Example: you hold 100 shares at Rs 200. The company offers 1 rights share for every 4 held at Rs 150.
+
+| Choice | What happens |
+| --- | --- |
+| Subscribe | You pay Rs 3,750 for 25 new shares and keep your ownership share |
+| Sell the rights entitlement (RE) | Rights entitlements trade on the exchange for a period; you receive cash for them |
+| Do nothing | Your rights lapse; you are diluted, and the share price usually adjusts down after the issue |
+
+The theoretical price after the issue is about (100 x 200 + 25 x 150) / 125 = **Rs 190**. If you ignore the rights, your 100 shares are worth about Rs 19,000 instead of Rs 20,000. Rights entitlements arrive in your demat account; check it during any rights issue.
+
+## Buybacks
+
+A buyback lets the company use cash to repurchase its own shares, through a **tender offer** (you offer shares at a fixed price) or, historically, through **open-market purchases** (SEBI has been phasing these out).
+
+### The acceptance ratio
+
+In a tender offer, a set portion is reserved for small shareholders. If more shares are tendered than the company wants to buy, only a fraction is accepted. The rest come back to your demat account at the market price, which often falls after the buyback closes.
+
+### The 2026 tax change
+
+| Period | Tax treatment for shareholders (summary) |
+| --- | --- |
+| Before 1 October 2024 | Company paid buyback tax; proceeds largely exempt for shareholders |
+| 1 October 2024 to 31 March 2026 | Proceeds taxed as deemed dividend at slab rate; cost of shares treated as a capital loss |
+| From 1 April 2026 | Proceeds taxed as capital gains (12.5% long-term above the exemption, 20% short-term for listed equity), with higher effective rates for promoters |
+
+Because the rules changed twice in two years, work out the after-tax result before tendering. Check the Tax hub for the exact computation.
+
+## Demergers
+
+In a demerger, a company transfers one business into a separate company and gives its shareholders shares in the new company. You end up holding two stocks.
+
+```mermaid
+flowchart LR
+  A[You hold 100 shares of Company A, cost Rs 1,00,000] --> B[Demerger, ratio 1:1]
+  B --> A2[100 shares of Company A, remaining business]
+  B --> C[100 shares of New Company C]
+```
+
+### Splitting your cost
+
+The company announces how to split the cost of acquisition, based on the share of net worth transferred. If it says 70% stays with A and 30% goes to C:
+
+| Holding | Cost |
+| --- | --- |
+| Company A shares | Rs 70,000 |
+| New Company C shares | Rs 30,000 |
+
+The holding period for both starts from your original purchase date. A qualifying demerger is generally tax-neutral at the time it happens. Many brokers do not update the split cost automatically, so your profit and loss statement can be wrong until you correct it.
+
+The new company's shares may take weeks to list. During that time, the price of the original stock adjusts on the ex-date to reflect the business it gave up.
+
+## Mergers and amalgamations
+
+In a merger, your shares in one company are swapped for shares of another in a fixed ratio. Fractions are usually sold and paid as cash. For tax, a qualifying amalgamation is generally tax-neutral, and the cost and holding period carry over.
+
+## The mistakes, priced
+
+| Mistake | Cost |
+| --- | --- |
+| Buying because "bonus shares are free" | You pay full value; nothing is gained |
+| Ignoring a rights issue | About 5% loss of value in the example above |
+| Selling bonus shares just after allotment without checking tax | A short-term gain on the whole sale value |
+| Forgetting to split cost after a demerger | Wrong tax filing and wrong return tracking |
+| Buying on the record date | You miss the entitlement because of T+1 settlement |
+
+## Keeping your holdings ledger right
+
+Corporate actions change the quantity, the per-share price and sometimes the identity of what you hold. Three records must agree:
+
+1. **Your transaction record:** contract notes and your own ledger.
+2. **The depository record:** your demat balance and the consolidated account statement, listed by **ISIN**.
+3. **The corporate-action notice:** the terms and dates announced on the exchange.
+
+Use the ISIN, not the company name, as the first column. Names change after mergers; the ISIN tells you which security you hold.
+
+**Author's calculation (fictional ledger).**
+
+| Month | Event | Quantity | Price per share | Cash | Amount invested |
+| --- | --- | --- | --- | --- | --- |
+| Jan | Bought | 100 | Rs 600 | -Rs 60,000 | Rs 60,000 |
+| Jun | Dividend Rs 6 a share | 100 | — | +Rs 600 | Rs 60,000 |
+| Jul | 1:1 bonus | 200 | Rs 300 | — | Rs 60,000 |
+| Nov | Dividend Rs 3 a share | 200 | — | +Rs 600 | Rs 60,000 |
+| Dec | 2-for-1 split | 400 | Rs 150 | — | Rs 60,000 |
+
+The holding is still worth Rs 60,000 at Rs 150, and the year's return is the Rs 1,200 of dividends plus any price change. If you had kept "100 shares at Rs 600" in your sheet, every later comparison would be wrong.
+
+For tax, the lots can differ from this return ledger. Bonus shares are generally treated as acquired at nil cost, while a split divides the original cost across the new shares. The Tax hub owns the rules.
+
+**Reconcile after each action and once a quarter:** list positions by ISIN from your statement, apply each action in date order, compare quantities, match dividends to the record-date holding, and find the cause of every difference.
+
+## India and the world
+
+US companies use splits, special dividends and large open-market buybacks, and US shareholders pay capital gains tax on buybacks they sell into. India's mechanics are similar, but the record-date rules, the reserved quota for small shareholders in tender buybacks and the frequent tax changes make Indian buybacks more complex to evaluate.
+
+## Checklist
+
+1. Watch exchange announcements for companies you hold.
+2. Note the record date and remember T+1.
+3. For rights issues, decide before the deadline: subscribe, sell or accept dilution.
+4. For buybacks, estimate acceptance and after-tax proceeds.
+5. After a demerger, record the split cost for both holdings.
+
+Related: [Reading an annual report](../reading-companies/reading-annual-report-red-flags.md), [Value traps and stock screening](../reading-companies/value-traps-stock-screening-india.md) and the [Indian stock market guide](../demat-brokers-and-protection/stock-market-india-guide.md).
+
+## Sources
+
+- SEBI regulations on buybacks, rights issues and listing obligations.
+- NSE and BSE corporate action pages for dates and ratios.
+- Income Tax Department and the Budget 2026 summaries for the buyback tax change.
+- SEC investor pages for comparison.
+- Worked numbers are made-up examples.
+
+Last checked on 11 December 2026.

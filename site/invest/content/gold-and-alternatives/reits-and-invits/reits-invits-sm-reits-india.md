@@ -1,0 +1,250 @@
+---
+title: "REITs, InvITs and SM REITs in India: how they pay, what they cost and what fractional real estate became"
+description: "How listed real estate and infrastructure investment trusts work in India, the 90% distribution rule, how distributions are taxed, the SM REIT framework with a Rs 10 lakh minimum and Rs 50 to 500 crore assets, what happened to fractional ownership platforms, the gross-to-net yield maths, the 12-month long-term clock, how a premium or discount to NAV changes your yield, and the net property income and leverage maths of a rental flat."
+slug: reits-invits-sm-reits-india
+hub: invest
+category: gold-and-alternatives
+subcategory: reits-and-invits
+tags: [reits, invits, sm-reits, fractional-real-estate, rental-yield, sebi, income]
+type: supporting
+tldr: "REITs own rent-paying commercial property and InvITs own infrastructure such as roads and power lines. Both are SEBI-regulated trusts listed on exchanges, must distribute at least 90% of net distributable cash flows, and can be bought in small lots like shares. SEBI's 2024 Small and Medium REIT (SM REIT) framework covers smaller properties worth Rs 50 crore to under Rs 500 crore with a Rs 10 lakh minimum per unit, and brought fractional ownership platforms under regulation. Distributions mix interest, dividends and repayment of capital, each taxed differently, and prices still swing with interest rates and occupancy."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/faqfiles/sep-2024/1726209828599.pdf
+  - https://www.sebi.gov.in/sebi_data/meetingfiles/mar-2024/1711622092457_2.pdf
+  - https://www.sebi.gov.in/legal/regulations/
+  - https://www.nseindia.com/
+  - https://www.incometaxindia.gov.in/
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-new-capital-gains-taxation-regime-pdf
+  - https://www.reit.com/
+---
+
+> [!WARNING]
+> **Not investment advice**
+>
+> This post explains how REITs, InvITs and SM REITs work. It does not name or recommend any trust or platform. Unit prices can fall, and distributions are not guaranteed. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+
+## In short
+
+- A **REIT** (real estate investment trust) owns income-producing commercial property such as offices, malls and warehouses.
+- An **InvIT** (infrastructure investment trust) owns infrastructure assets such as toll roads, power transmission lines or pipelines.
+- Both are **SEBI-regulated**, **listed**, and must distribute at least **90% of net distributable cash flows**.
+- **SM REITs** (from 2024) cover smaller assets of **Rs 50 crore to under Rs 500 crore** per scheme, with a **Rs 10 lakh** minimum unit price.
+- Fractional ownership platforms that pooled money for single buildings had to move into the SM REIT framework.
+
+This post is part of the gold and alternatives category.
+
+## How a REIT works
+
+```mermaid
+flowchart LR
+  I[Unitholders] -- buy units --> R[REIT trust]
+  R --> SPV[Property-owning companies]
+  SPV -- rent from tenants --> R
+  R -- at least 90% of net distributable cash --> I
+  M[Manager] -. runs .-> R
+  T[Trustee] -. oversees .-> R
+  SEBI[SEBI] -. regulates .-> R
+```
+
+| Feature | REIT | InvIT | SM REIT |
+| --- | --- | --- | --- |
+| Assets | Completed, rent-yielding commercial real estate (mostly) | Infrastructure projects | Smaller real estate assets per scheme |
+| Asset size | Minimum Rs 500 crore | Project-based | Rs 50 crore to under Rs 500 crore per scheme |
+| Minimum investment | One unit when traded on exchange | One lot as set for the trust | Rs 10 lakh |
+| Distribution rule | At least 90% of net distributable cash flows | At least 90% | Higher payout norms, often 100% of net cash flows |
+| Listing | Listed | Listed (public) or private | Listed |
+
+## Gross yield is not what you keep
+
+A made-up REIT unit priced at Rs 300 distributes Rs 21 a year. The headline **distribution yield** is 7%. But:
+
+| Component of the Rs 21 | Typical tax treatment (summary) |
+| --- | --- |
+| Interest from the property companies | Taxed at your slab rate |
+| Dividend from the property companies | Exempt or taxable depending on the SPV's tax regime |
+| Repayment of debt (capital) | Reduces your cost of acquisition, taxed on eventual sale |
+| Rental income passed through | Taxed at slab rate |
+
+After 30% tax on the taxable parts, your net yield may be closer to 5% to 6%. Each trust publishes the break-up for every distribution; use it when filing. The Tax hub owns the details.
+
+Units are also traded, so the price moves. When interest rates rise, the price usually falls because the fixed distribution looks less attractive than new bonds. When office occupancy falls, distributions can be cut.
+
+## The 12-month clock and the price you pay
+
+Two timing facts change what you keep from a listed REIT or InvIT.
+
+**The holding-period clock.** From 23 July 2024, listed units of business trusts (REITs and InvITs) count as long-term after **12 months**, down from 36 months. The CBDT's capital gains FAQ says so directly. In summary, for tax year 2026-27:
+
+| Holding period of listed units | Gain on sale (summary) |
+| --- | --- |
+| 12 months or less | Short-term, 20% |
+| More than 12 months | Long-term, 12.5% on gains above the shared Rs 1.25 lakh yearly exemption for listed equity-type assets |
+
+The Rs 1.25 lakh exemption is shared with your equity shares and equity funds, so a large equity gain in the same year uses it up. Selling a unit a few weeks before the 12-month mark can turn a 12.5% gain into a 20% one. The Tax hub owns the full computation, including how the capital-repayment part of past distributions changes your cost.
+
+**The premium or discount to NAV.** Each trust publishes a net asset value (NAV) per unit from independent valuations, but you buy at the market price. The distribution is fixed by the trust's cash flow, not by your price. Using the made-up Rs 21 distribution from above:
+
+| You buy at | Versus a NAV of Rs 300 | Distribution yield on your price |
+| --- | --- | --- |
+| Rs 330 | 10% premium | 6.36% |
+| Rs 300 | At NAV | 7.00% |
+| Rs 270 | 10% discount | 7.78% |
+
+Author's calculation: yield = Rs 21 / price paid.
+
+A discount is not automatically a bargain. Markets often price a unit below NAV because they doubt the valuation, expect vacancies or see debt rising. A premium means you pay for the trust's future growth before it arrives. Compare the price with NAV, then read why the gap exists.
+
+**Reinvest or spend?** A distribution is cash leaving the trust. Reinvesting it into the same trust raises concentration in one building portfolio and one sector. For most households, it is cleaner to route distributions into the next planned investment in the overall allocation, or into spending if you are retired.
+
+## Who runs the trust: sponsor, manager and trustee
+
+An Indian REIT is a trust, not a company. Four parties divide the work.
+
+| Party | Role | What to check |
+| --- | --- | --- |
+| Sponsor | Sets up the trust and seeds it with assets; keeps a stake | How large a holding it keeps, and whether it sells assets to the trust at fair prices |
+| Manager | Runs leases, debt, acquisitions and disclosures; earns a fee | Fee basis (on assets, income or deals), conflicts with the sponsor |
+| Trustee | Holds assets for unitholders; reviews valuations, related-party deals and distributions | Independence and record of saying no |
+| Unitholders | Own the economic claim and vote on key matters | Your share: 25,000 units out of 10 crore is 0.025% |
+
+The manager is where governance quality lives. A fee charged on assets under management rewards growth in size, while a fee linked to distributable cash rewards income.
+
+## From rent to distribution
+
+**Author's calculation (fictional).**
+
+| Line | Rs crore |
+| --- | --- |
+| Rent collected | 120 |
+| Property operating expenses | -18 |
+| Net operating income | 102 |
+| Interest and debt service | -22 |
+| Maintenance capital spending | -6 |
+| Reserves | -4 |
+| **Net distributable cash flow (NDCF)** | **70** |
+| Minimum distribution (90%) | 63 |
+
+With 63 crore units outstanding, that is a distribution per unit (DPU) of Rs 1.00. NDCF is a cash measure, so it can differ a lot from reported profit, which includes depreciation and fair-value changes.
+
+**Reading DPU.** A falling DPU is one of the clearest signs of vacancies, higher interest costs or dilution from new units. A high share of return of capital in the payout means more of your own money is coming back, not more income being earned.
+
+## What drives REIT and InvIT returns
+
+| Driver | Effect |
+| --- | --- |
+| Occupancy and rent escalations | Higher rent and full buildings raise distributions |
+| Lease length and tenant quality | Long leases with strong tenants make cash flows steadier |
+| Interest rates | Rising rates usually hurt prices |
+| Debt in the trust | Higher borrowing raises risk |
+| For InvITs: traffic, tariffs and concession end dates | Toll roads and power lines have limited lives; distributions include capital return |
+
+InvIT distributions often include a large **return of capital**, because a toll road concession ends after a fixed period. A high distribution yield on an asset with a short remaining life is not a sign of a bargain.
+
+## Fractional real estate and SM REITs
+
+Before 2024, several online platforms let investors buy small fractions of single commercial buildings through special-purpose companies or LLPs, often with minimums of Rs 10 lakh to Rs 25 lakh. These were not SEBI-regulated pooled vehicles, and investors depended on the platform's structure and goodwill.
+
+SEBI's **SM REIT** framework (March 2024) brought this activity under regulation. Platforms pooling money for real estate in this way must register as SM REIT investment managers, follow disclosure and valuation rules, and list the units. Investors gain regulation and disclosure, but should still check:
+
+- A single building or a handful means **concentration risk**: one tenant leaving can cut income sharply.
+- **Liquidity** on the exchange can be thin for smaller schemes.
+- **Fees**: management fees and costs reduce the advertised yield.
+- **Valuation**: independent valuation and the quality of lease contracts.
+
+> [!TIP]
+> **Read the offer document**
+>
+> For any REIT, InvIT or SM REIT, read the tenant list, lease expiry profile, debt level, fee structure and the break-up of past distributions before investing.
+
+## REIT vs buying a rental flat in India
+
+Many Indian households buy a second flat for rental income. Comparing a listed REIT against a physical residential flat highlights the trade-offs clearly:
+
+| Factor | Listed REIT | Physical residential flat |
+| --- | --- | --- |
+| Entry ticket | One unit (a few hundred rupees) | Rs 50 lakh to Rs 2 crore+ plus stamp duty and registration |
+| Typical gross yield | Commercial office/retail yields, often 6% to 8% | Residential rental yields in metros, often 2% to 3.5% |
+| Liquidity | Sold on NSE or BSE in T+1 | Months to sell; high brokerage and legal friction |
+| Diversification | Dozens of buildings and tenants in one unit | One flat, one building, one tenant |
+| Management effort | Run by a SEBI-regulated manager | Tenant search, vacancies, repairs, society disputes |
+| Leverage | You normally buy with cash; the trust holds moderate debt | Easy to buy with a home loan (which cuts net cash flow until paid off) |
+| Price visibility | Marked to market every second on the exchange | Hidden until you try to sell |
+
+The daily price visibility of a REIT feels uncomfortable to people used to physical property, even though physical property values also move with interest rates and local demand. On the other hand, a REIT offers no personal use value and no easy way to renovate or add value yourself.
+
+### Net property income: the number to compare
+
+Gross rent is not the return on a flat. The figure to compare with a REIT yield or an FD rate is **net property income (NPI)**: rent actually received, minus every recurring cost of owning the flat.
+
+**Author's calculation (fictional).** A flat costs Rs 1 crore and rents for Rs 25,000 a month.
+
+| Item | Per year |
+| --- | --- |
+| Gross rent (12 months) | Rs 3,00,000 |
+| Society maintenance (Rs 3,000 a month) | minus Rs 36,000 |
+| Property tax | minus Rs 10,000 |
+| One month of vacancy between tenants | minus Rs 25,000 |
+| Repairs, painting and insurance (yearly average) | minus Rs 20,000 |
+| **Net property income** | **Rs 2,09,000 (2.09% of the price)** |
+
+Income tax on the rent comes on top. The appreciation of the flat is the rest of the return, and it is uncertain and taxed when you sell.
+
+### Leverage: why a home loan changes the sign
+
+Now buy the same flat with Rs 20 lakh of your own money and an Rs 80 lakh loan at an assumed 8.5%. First-year interest is about **Rs 6.8 lakh**. The NPI of Rs 2.09 lakh covers less than a third of it, so the flat costs you about **Rs 4.71 lakh a year** before principal repayment. The plan only works if the price rises fast enough to cover that gap and still beat what the Rs 20 lakh would have earned elsewhere.
+
+Leverage also magnifies both directions. A 10% rise in the flat's price is Rs 10 lakh, a 50% gain on your Rs 20 lakh. A 10% fall wipes out half of it, and the loan still has to be paid.
+
+### Checks before buying any property
+
+Physical property carries legal risks that a listed trust does not. Before paying a token amount:
+
+1. **Title chain:** get a lawyer to trace ownership documents back over a long period (often 30 years) and confirm the seller can sell.
+2. **Encumbrance certificate:** from the sub-registrar, to see any registered loans or charges on the property.
+3. **RERA registration:** for an under-construction project, check the project number on your state's RERA website, the approved plan and the promised completion date.
+4. **Approvals:** sanctioned building plan, and for a ready flat, the occupancy or completion certificate.
+5. **Dues:** society, electricity and property tax dues cleared by the seller.
+
+If these checks feel like a lot of work for one asset, that is part of what a REIT's management fee pays for.
+
+## Where they fit
+
+- As a **small income sleeve** within the debt or alternatives part of a portfolio.
+- As a way to own commercial property without buying a whole building.
+- Not as a replacement for an emergency fund or for guaranteed income.
+
+A household that already owns a home has large property exposure; adding a lot of REITs concentrates it further.
+
+## India and the world
+
+The US has had REITs since 1960, and they are a large listed sector with hundreds of trusts. Singapore and Japan also have mature REIT markets. India's market is young but growing, with a small number of listed REITs and InvITs. US REITs must distribute 90% of taxable income, similar to India's rule.
+
+## Checklist
+
+1. Check the trust's assets, tenants, lease expiries and debt.
+2. Look at the tax break-up of distributions, and note the date each lot crosses 12 months.
+3. Compare the price with the latest NAV and find out why any gap exists.
+4. If the alternative is a rental flat, compare REIT yield with net property income, not gross rent.
+5. Understand that prices move with interest rates and occupancy.
+6. For SM REITs, check concentration, liquidity and fees.
+7. Keep the allocation modest.
+
+Related: [Bonds for retail investors](../bonds-and-gsecs/bonds-gsecs-rbi-retail-direct-india.md), [Gold investment options in India](../gold/gold-investment-options-india.md) and [Alternative investments that promise high returns](../unlisted-and-pre-ipo/alternative-investments-high-return-claims-india.md).
+
+## Sources
+
+- SEBI (Real Estate Investment Trusts) Regulations, 2014 and SEBI (Infrastructure Investment Trusts) Regulations, 2014, as amended.
+- SEBI board note (March 2024) and FAQs (September 2024) on SM REITs.
+- NSE for listed trusts; Income Tax Department for taxation.
+- CBDT FAQs on the new capital gains regime (2024) for the 12-month holding period of listed business trust units.
+- State RERA portals and sub-registrar offices for project registration and encumbrance records.
+- Nareit (reit.com) for US context.
+- Worked numbers are the author's illustration.
+
+Last checked on 11 December 2026.

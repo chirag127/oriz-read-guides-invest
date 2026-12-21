@@ -1,0 +1,14 @@
+{
+  "topic": "tax",
+  "name": "Tax",
+  "summary": "Income tax under the 2025 Act, capital gains, TDS, ITR and NRI tax.",
+  "linkForm": "/{slug}/",
+  "alerts": {
+    "NOTE": "info",
+    "TIP": "tip",
+    "WARNING": "warning"
+  },
+  "notAdvice": {
+    "true": "<NotAdvice lastChecked=\"{lastChecked}\" />"
+  }
+}

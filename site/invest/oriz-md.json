@@ -1,0 +1,11 @@
+{
+  "topic": "invest",
+  "name": "Investing",
+  "summary": "Mutual funds, stocks, gold, bonds and financial planning.",
+  "linkForm": "/blog/{slug}/",
+  "alerts": {
+    "NOTE": "info",
+    "TIP": "tip",
+    "WARNING": "warning"
+  }
+}
