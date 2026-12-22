@@ -1,30 +1,32 @@
 # Oriz Tax blog hub: agent instructions
 
-Tax guides at `oriz.in/blog/tax/`. Read `okf/index.md` first.
-
-## Location
-
-- Repository `chirag127/oriz-blog-tax`, checked out as the submodule `hubs/oriz-blog-tax` inside the blog umbrella `chirag127/oriz-guides`.
-- `oriz-guides` is itself the `guides/` submodule of the top umbrella `chirag127/oriz-root` (home site, with `apps/` = `oriz-apps` and `kit/` = `oriz-kit`).
-- Shared blog work (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog rules, new-hub template) lives in `oriz-guides`, not here.
-- This repo builds on its own. It reads no sibling folders; the `@chirag127/*` packages come from `vendor/` tarballs.
-- Commit and push here first, then bump the pointer in `oriz-guides`.
-
-## Stack
-
-- Astro 7 static site, `base: "/blog/tax"`, MDX content collection (`src/content.config.ts`).
-- Shell and design tokens from `@chirag127/oriz-shell` and `@chirag127/oriz-design` (file: links to ../../../../../../../oriz-misc/subs/oriz-kit/packages).
-- Cloudflare Worker `oriz-blog-tax`, assets only, `assets.base_path: '/blog/tax'`. workers.dev only; Finalize adds oriz.in routes.
-
 ## Commands
 
-`npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, `npm run check:budget` (use `npm install --legacy-peer-deps`, not pnpm). Details in `okf/commands.md`.
+Run in `.`; commands come from `package.json`.
+
+- Install: `pnpm install`.
+- dev: `pnpm run dev`.
+- build: `pnpm run build`.
+- typecheck: `pnpm run typecheck`.
+- check: `pnpm run check`.
+- lint: `pnpm run lint`.
+- test: `pnpm run test`.
+- check:budget: `pnpm run check:budget`.
+- preview: `pnpm run preview`.
+
+## Ownership
+
+- This scope is `subs/oriz-read/subs/oriz-read-guides/subs/oriz-read-guides-invest/site/tax` inside the ORIZ family.
+- Repository knowledge: [okf/index.md](../../okf/index.md).
+- Family instructions: [oriz-site AGENTS.md](../../../../../../../../AGENTS.md).
+- Workspace standards: [C:/ws/AGENTS.md](../../../../../../../../../../../../AGENTS.md).
+- Parent bundle: [okf/index.md](../../okf/index.md).
+- Parent instructions: [AGENTS.md](../../../../AGENTS.md).
+- Put implementation details and review lessons in the owning repository bundle. Work in the child first, then update parent Git pointers bottom-up.
 
 ## Rules
 
-- Posts live at `content/<category>/<subcategory>/<slug>.mdx`; the category tree is `src/lib/taxonomy.ts`. The frontmatter contract is `src/lib/schema.ts` and `okf/decisions.md`.
-- No runtime AI on blog pages. TL;DR, related posts and glossary are build time.
-- Posts with `sensitive: true` render no ad slot.
-- Heavy libraries (recharts, mermaid) load only with dynamic `import()`. JS budget 300 KB gzip per page.
-- Output must stay under 19,000 files (`scripts/check-files.ts`).
-- Never create `log.md`. Never mark notes deprecated: rewrite or delete them.
+- Keep content in the owning area or site package. Family-wide feeds, taxonomy, and cross-hub rules belong to oriz-read-guides.
+- Cite dated primary sources for money, health, government, and legal claims. Do not fabricate authors, checks, or data.
+- Use the shared shell. Keep URL prefixes, canonicals, sitemaps, and redirects consistent with the umbrella route table.
+- Keep credentials out of tracked files. Preserve existing child work. Do not create CLAUDE.md or log.md.
