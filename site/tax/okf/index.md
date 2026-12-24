@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: Oriz blog tax hub knowledge
 description: Site architecture, commands, content layout, frontmatter contract, migration ledger and decisions for the tax hub of the oriz.in blog (oriz.in/blog/tax/).
-license: "AGPL-3.0-or-later"
+license: "MIT"
 ---
 
 # Oriz blog tax hub knowledge

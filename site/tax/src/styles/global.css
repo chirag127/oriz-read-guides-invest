@@ -1,15 +1,16 @@
 @import '@chirag127/oriz-design/globals.css';
-@source '../../node_modules/@chirag127/oriz-shell/src';
+@import '@chirag127/oriz-shell/shell.css';
 
-html { font-size: 18px; }
-body { font-family: var(--font-sans); line-height: 1.6; }
+:where(h1, h2, h3, h4, h5, h6) { text-wrap: balance; overflow-wrap: anywhere; }
+article { overflow-wrap: anywhere; }
+:where(a, button, summary, input, select, textarea):focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
 code, kbd, samp { font-family: var(--font-mono); }
 
 /* Post body: reading text keeps about 70 characters per line. */
 .post > * + * { margin-top: 1rem; }
 .post h2 { margin-top: 2.25rem; font-size: 1.5rem; font-weight: 700; line-height: 1.25; scroll-margin-top: 1rem; }
 .post h3 { margin-top: 1.75rem; font-size: 1.15rem; font-weight: 600; scroll-margin-top: 1rem; }
-.post h4 { margin-top: 1.25rem; font-weight: 600; }
+.post h4 { margin-top: 1.25rem; font-weight: 600; scroll-margin-top: 1rem; }
 .post p, .post li { max-width: 70ch; }
 .post ul { list-style: disc; padding-left: 1.5rem; }
 .post ol { list-style: decimal; padding-left: 1.5rem; }
@@ -19,8 +20,8 @@ code, kbd, samp { font-family: var(--font-mono); }
 .post blockquote { border-left: 3px solid var(--border); padding-left: 1rem; color: var(--muted-foreground); }
 .post hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
 .post :not(pre) > code { font-size: 0.875em; padding: 0.1em 0.35em; border-radius: 0.3rem; background: var(--muted); }
-.post pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--border); border-radius: 0.5rem; font-size: 0.875rem; }
-.post table { display: block; overflow-x: auto; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.post pre { max-width: 100%; overflow-x: auto; padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.875rem; overflow-wrap: normal; }
+.post table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .post th, .post td { border-bottom: 1px solid var(--border); padding: 0.45rem 0.7rem; text-align: left; vertical-align: top; }
 .post th { font-weight: 600; background: var(--muted); }
 .post img { max-width: 100%; height: auto; }
@@ -49,6 +50,10 @@ code, kbd, samp { font-family: var(--font-mono); }
   padding: 1rem 1.25rem;
   font-size: 1rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
+  max-height: calc(100svh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
 }
 .oriz-term-popover::backdrop { background: rgb(0 0 0 / 0.25); }

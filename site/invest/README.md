@@ -2,13 +2,16 @@
 
 India-first investing and personal finance guides, served at <https://oriz.in/blog/invest/>.
 
-## Where this repo lives
+## Where this package lives
 
-- This repo: `chirag127/oriz-blog-invest`.
-- It is a Git submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides`.
-- `oriz-guides` is mounted at `guides/` in the top umbrella `chirag127/oriz-root`.
+- This is `site/invest` in `chirag127/oriz-read-guides-invest`, not a separate repository.
+- The area repository lives at `subs/oriz-read/subs/oriz-read-guides/subs/oriz-read-guides-invest` in `oriz-site`.
+- Shared blog pages, redirects and cross-hub checks belong to the `oriz-read-guides` umbrella.
+- The site uses Astro with MDX and React islands. Shared shell and design packages are linked from `oriz-misc/subs/oriz-kit` in the family checkout.
 
 ## Commands
+
+Run these commands from `site/invest`. The family checkout and linked shared packages are required; follow the `oriz-site` build prerequisites before building this package.
 
 | Job | Command |
 | --- | --- |
@@ -20,8 +23,10 @@ India-first investing and personal finance guides, served at <https://oriz.in/bl
 | JS budget | `pnpm check:budget` |
 | Local preview | `pnpm preview` |
 
-Agent and content rules: `AGENTS.md` and `okf/index.md`.
+Edit guides in `content/<category>/<subcategory>/<slug>.md`. The dev, build, typecheck and test commands generate ignored `.mdx` twins; do not edit those generated files.
+
+Agent and content rules: `AGENTS.md` and the [area knowledge index](../../okf/index.md).
 
 ## License
 
-AGPL-3.0-or-later. Posts are general education, not investment advice.
+MIT. Posts are general education, not investment advice.

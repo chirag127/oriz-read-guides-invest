@@ -8,8 +8,8 @@ interface Props {
 }
 const { page, pages, hrefFor } = Astro.props
 const numbers = Array.from({ length: pages }, (_, i) => i + 1)
-const link = buttonVariants({ variant: 'outline' })
-const current = buttonVariants({ variant: 'default' })
+const link = buttonVariants({ variant: 'ghost' }) + ' rounded-none'
+const current = link + ' bg-muted text-foreground'
 ---
 {pages > 1 && (
   <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">

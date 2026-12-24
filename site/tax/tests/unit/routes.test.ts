@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
+import { crumbsFor, crumbsJsonLd } from '@/lib/nav';
 import type { PostMeta } from '@/lib/related';
 import { categoryHref, RESERVED_SLUGS, resolvePath, staticPaths, subcategoryHref } from '@/lib/routes';
 import { CATEGORIES } from '@/lib/taxonomy';
+import { withBase } from '@/lib/url';
 
 const post = (slug: string, category: string, subcategory: string): PostMeta => ({
   slug,
@@ -71,6 +73,16 @@ describe('staticPaths', () => {
 });
 
 describe('hrefs', () => {
+  it('does not duplicate the tax base in breadcrumb links and JSON-LD', () => {
+    const current = withBase('/capital-gains/');
+    const crumbs = crumbsFor({ current, category: 'capital-gains' });
+    expect(crumbs.at(-1)?.href).toBe('/blog/tax/capital-gains/');
+    expect(crumbsJsonLd(crumbs).at(-1)?.url).toBe('https://oriz.in/blog/tax/capital-gains/');
+    expect(withBase('/blog/tax')).toBe('/blog/tax');
+    expect(withBase('/blog/tax/')).toBe('/blog/tax/');
+    expect(withBase('/blog/taxation/')).toBe('/blog/tax/blog/taxation/');
+  });
+
   it('builds trailing-slash URLs', () => {
     expect(categoryHref('itr-filing')).toBe('/itr-filing/');
     expect(categoryHref('itr-filing', 2)).toBe('/itr-filing/page/2/');

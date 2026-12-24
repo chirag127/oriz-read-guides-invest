@@ -65,9 +65,9 @@ const guide = {
   <meta slot="head" property="og:image" content={ogImage} />
   <meta slot="head" property="og:locale" content={SITE.locale} />
   <meta slot="head" name="twitter:card" content="summary" />
-  <div class="flex w-full flex-col px-4 py-6 sm:px-6 lg:flex-row lg:gap-8">
+  <div class="flex min-w-0 w-full flex-col lg:flex-row lg:gap-8">
     <InvestSidebar toc={toc} />
-    <div class="min-w-0 flex-1">
+    <div class="invest-content min-w-0 flex-1">
       <slot />
     </div>
   </div>

@@ -15,7 +15,7 @@ const here = (href: string) => path === href;
 ---
 <Button type="button" id="inv-drawer-open" variant="outline" className="mb-4 lg:hidden" aria-controls="inv-side" aria-expanded="false">Guides and contents</Button>
 <div id="inv-backdrop" class="fixed inset-0 z-40 hidden bg-black/50 lg:hidden" aria-hidden="true"></div>
-<aside id="inv-side" aria-label="Guide navigation" data-pagefind-ignore="all" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:rounded-xl lg:border lg:bg-card">
+<aside id="inv-side" aria-label="Guide navigation" data-pagefind-ignore="all" class="fixed inset-y-0 left-0 z-50 w-72 max-w-[calc(100vw-2rem)] -translate-x-full overflow-y-auto overscroll-contain border-r bg-background p-4 transition-transform motion-reduce:transition-none lg:static lg:z-auto lg:w-56 lg:shrink-0 lg:translate-x-0 lg:self-start lg:border-0 lg:bg-transparent lg:p-0">
   <div class="mb-3 flex items-center justify-between lg:hidden">
     <span class="font-semibold">Menu</span>
     <Button type="button" id="inv-drawer-close" variant="outline" size="sm">Close</Button>
@@ -24,7 +24,7 @@ const here = (href: string) => path === href;
     <nav aria-label="On this page" class="mb-5">
       <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground">On this page</p>
       <ul class="grid gap-1">
-        {toc.map((t) => (<li><a href={`#${t.id}`} class="block rounded-md px-2 py-1.5 text-sm hover:bg-muted">{t.label}</a></li>))}
+        {toc.map((t) => (<li><a href={`#${t.id}`} class="block min-h-11 rounded-md px-3 py-2 text-sm text-foreground hover:bg-muted lg:min-h-9 lg:py-1.5">{t.label}</a></li>))}
       </ul>
     </nav>
   )}
@@ -35,13 +35,13 @@ const here = (href: string) => path === href;
       const open = path.startsWith(href);
       return (
         <details class="group mb-1" open={open}>
-          <summary class="cursor-pointer rounded-md px-2 py-1.5 text-sm font-medium hover:bg-muted">{c.shortTitle} <span class="text-muted-foreground">({catCounts.get(c.slug) ?? 0})</span></summary>
+          <summary class="min-h-11 cursor-pointer rounded-md px-3 py-2 text-sm font-medium hover:bg-muted lg:min-h-9 lg:py-1.5">{c.shortTitle} <span class="text-muted-foreground">({catCounts.get(c.slug) ?? 0})</span></summary>
           <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
-            <li><a href={href} aria-current={here(href) ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', here(href) && 'bg-primary text-primary-foreground hover:bg-primary']}>All {c.shortTitle}</a></li>
+            <li><a href={href} aria-current={here(href) ? 'page' : undefined} class:list={['block min-h-11 rounded-md px-3 py-2 text-sm text-foreground hover:bg-muted lg:min-h-9 lg:py-1.5', here(href) && 'bg-muted font-medium']}>All {c.shortTitle}</a></li>
             {c.subcategories.map((s) => {
               const sh = withBase(`/${c.slug}/${s.slug}/`);
               const n = subCounts.get(`${c.slug}/${s.slug}`) ?? 0;
-              return (<li><a href={sh} aria-current={here(sh) ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', here(sh) && 'bg-primary text-primary-foreground hover:bg-primary']}>{s.title}{n > 0 && <span class="text-muted-foreground"> ({n})</span>}</a></li>);
+              return (<li><a href={sh} aria-current={here(sh) ? 'page' : undefined} class:list={['block min-h-11 rounded-md px-3 py-2 text-sm text-foreground hover:bg-muted lg:min-h-9 lg:py-1.5', here(sh) && 'bg-muted font-medium']}>{s.title}{n > 0 && <span class="text-muted-foreground"> ({n})</span>}</a></li>);
             })}
           </ul>
         </details>
@@ -53,11 +53,53 @@ const here = (href: string) => path === href;
 <script is:inline>
   (function () {
     var side = document.getElementById('inv-side'), bd = document.getElementById('inv-backdrop'), o = document.getElementById('inv-drawer-open'), c = document.getElementById('inv-drawer-close');
-    if (!side || !o) return;
-    function set(v) { side.classList.toggle('-translate-x-full', !v); bd.classList.toggle('hidden', !v); o.setAttribute('aria-expanded', String(v)); }
+    if (!side || !bd || !o || !c) return;
+    var desktop = window.matchMedia('(min-width: 64rem)');
+    var opened = false;
+    function set(v, restoreFocus) {
+      opened = v && !desktop.matches;
+      side.classList.toggle('-translate-x-full', !opened);
+      bd.classList.toggle('hidden', !opened);
+      side.inert = !desktop.matches && !opened;
+      o.setAttribute('aria-expanded', String(opened));
+      if (opened) c.focus();
+      else if (restoreFocus) o.focus();
+    }
+    set(false);
     o.addEventListener('click', function () { set(true); });
-    c.addEventListener('click', function () { set(false); });
-    bd.addEventListener('click', function () { set(false); });
-    side.querySelectorAll('nav[aria-label="On this page"] a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+    c.addEventListener('click', function () { set(false, true); });
+    bd.addEventListener('click', function () { set(false, true); });
+    desktop.addEventListener('change', function () {
+      var hadFocus = side.contains(document.activeElement);
+      set(false, hadFocus && !desktop.matches);
+    });
+    side.addEventListener('keydown', function (event) {
+      if (!opened) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        set(false, true);
+      } else if (event.key === 'Tab') {
+        var items = Array.from(side.querySelectorAll('a[href], button, summary')).filter(function (item) { return item.getClientRects().length > 0; });
+        var first = items[0], last = items[items.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+    side.querySelectorAll('nav[aria-label="On this page"] a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (!opened) return;
+        set(false);
+        var heading = document.getElementById(a.hash.slice(1));
+        if (heading) {
+          heading.setAttribute('tabindex', '-1');
+          heading.focus({ preventScroll: true });
+        }
+      });
+    });
   })();
 </script>
