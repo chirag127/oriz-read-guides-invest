@@ -1,5 +1,6 @@
-@import '@chirag127/oriz-design/globals.css';
-@import '@chirag127/oriz-shell/shell.css';
+@import '@chirag127/oriz-theme/globals.css';
+@import '@chirag127/oriz-theme/shell.css';
+@import '@chirag127/oriz-astro/sources.css';
 
 :where(h1, h2, h3, h4, h5, h6) { text-wrap: balance; overflow-wrap: anywhere; }
 article { overflow-wrap: anywhere; }

@@ -1,5 +1,5 @@
 // Breadcrumb and footer data, built from src/lib/taxonomy.ts.
-import type { NavItem } from '@chirag127/oriz-shell';
+import type { NavItem } from '@chirag127/oriz-core';
 import { categoryHref, subcategoryHref } from './routes';
 import { CATEGORIES, getCategory, getSubcategory, HUB } from './taxonomy';
 import { withBase } from './url';

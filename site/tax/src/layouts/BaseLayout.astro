@@ -1,6 +1,6 @@
 ---
 import '@/styles/global.css'
-import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
+import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
 import { topicLinks } from '@/lib/nav'
 import { HUB } from '@/lib/taxonomy'
 import { withBase } from '@/lib/url'
@@ -44,7 +44,20 @@ const guide = {
   siteUrl="https://oriz.in/"
   jsonLd={jsonLd}
   noindex={noindex}
-  name={HUB.name}
+  name="Oriz"
+  footer={{
+    home: { label: 'Oriz home', href: 'https://oriz.in/' },
+    name: HUB.name,
+    blurb: HUB.tagline,
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    license: 'MIT',
+    sourceHref: 'https://github.com/chirag127',
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+  }}
   homeHref={withBase('/')}
   badge="TAX"
   section="Tax"
