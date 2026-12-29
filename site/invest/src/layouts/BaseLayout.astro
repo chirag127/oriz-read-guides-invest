@@ -1,6 +1,6 @@
 ---
 import '~/styles/global.css';
-import GuideLayout from '@chirag127/oriz-shell/GuideLayout.astro';
+import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
 import InvestSidebar from '~/components/InvestSidebar.astro';
 import { withBase } from '~/lib/routes';
 import { SITE } from '~/lib/seo';
@@ -46,7 +46,20 @@ const guide = {
   siteUrl="https://oriz.in"
   jsonLd={jsonLd}
   noindex={noindex}
-  name="Oriz Invest"
+  name="Oriz"
+  footer={{
+    home: { label: 'Oriz home', href: 'https://oriz.in/' },
+    name: "Oriz Invest",
+    blurb: "Plain-language investing and personal finance guides for India, with global comparisons. Education only: no tips, no paid rankings.",
+    legal: [
+      { label: 'Privacy policy', href: '/legal/privacy/' },
+      { label: 'Terms of use', href: '/legal/terms/' },
+      { label: 'Cookies', href: '/legal/cookies/' },
+    ],
+    license: 'MIT',
+    sourceHref: 'https://github.com/chirag127',
+    copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
+  }}
   homeHref={withBase('/')}
   badge="INV"
   section="Invest"

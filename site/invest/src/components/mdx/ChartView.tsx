@@ -1,4 +1,4 @@
-import { Skeleton } from '@chirag127/oriz-shell/ui/skeleton';
+import { Skeleton } from '@chirag127/oriz-ui/skeleton';
 import { lazy, Suspense, useEffect, useState } from 'react';
 import type { ChartProps } from './chart-types';
 

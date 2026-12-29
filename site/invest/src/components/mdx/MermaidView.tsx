@@ -1,4 +1,4 @@
-import { Card, CardContent } from '@chirag127/oriz-shell';
+import { Card, CardContent } from '@chirag127/oriz-ui';
 import { useEffect, useId, useRef, useState } from 'react';
 
 interface MermaidProps {
