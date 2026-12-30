@@ -26,6 +26,7 @@ const nav = [
 ]
 const more = [
   { label: 'Free money tools', href: 'https://oriz.in/money/' },
+  { label: 'Third-party software notices', href: withBase('/THIRD_PARTY_NOTICES.txt') },
   { label: 'Source code (MIT)', href: 'https://github.com/chirag127/oriz-blog-tax' },
 ]
 const guide = {
@@ -69,7 +70,7 @@ const guide = {
   topicsTitle="Tax topics"
   topics={tools}
   more={more}
-  credit="General information, not tax advice."
+  credit="General information, not tax advice. Checklist progress is stored in this browser across visits. Uncheck items to reset them, or clear this site's browser data to remove it."
   {...guide}
 >
   <link slot="head" rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />

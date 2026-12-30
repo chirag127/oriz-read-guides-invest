@@ -27,6 +27,7 @@ const nav = [
 ];
 const more = [
   { label: 'All Oriz blogs', href: 'https://oriz.in/blog/' },
+  { label: 'Third-party software notices', href: withBase('/THIRD_PARTY_NOTICES.txt') },
   { label: 'Source code (MIT)', href: 'https://github.com/chirag127/oriz-blog-invest' },
 ];
 const ogImage = new URL(withBase(`/${SITE.defaultOgImage}`), Astro.site ?? SITE.url).href;
@@ -64,6 +65,7 @@ const guide = {
   badge="INV"
   section="Invest"
   nav={nav}
+  search={{ bundlePath: withBase('/pagefind/') }}
   menu={TOOL_LIST}
   blurb="Plain-language investing and personal finance guides for India, with global comparisons. Education only: no tips, no paid rankings."
   sectionTitle="Invest"
@@ -71,7 +73,7 @@ const guide = {
   topicsTitle="Free tools"
   topics={TOOL_LIST.slice(0, 6)}
   more={more}
-  credit="Not investment advice. The author is not a SEBI-registered investment adviser."
+  credit="Not investment advice. The author is not a SEBI-registered investment adviser. Checklist progress is stored in this browser across visits. Uncheck items to reset them, or clear this site's browser data to remove it."
   {...guide}
 >
   <link slot="head" rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
