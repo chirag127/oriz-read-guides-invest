@@ -1,6 +1,6 @@
 // Shared data for category, subcategory and all-posts listing routes.
 import { getAllPosts, getPostsByCategory, getPostsBySubcategory, type PostSummary } from './content';
-import { withBase } from './routes';
+import { blogHref, subcategoryHref } from './routes';
 import { CATEGORIES, getCategory, getSubcategory, POSTS_PER_PAGE } from './taxonomy';
 
 export interface Crumb {
@@ -11,7 +11,7 @@ export interface Crumb {
 export const ROOT_CRUMBS: readonly Crumb[] = [
   { label: 'Oriz', href: 'https://oriz.in/' },
   { label: 'Blog', href: 'https://oriz.in/blog/' },
-  { label: 'Invest', href: withBase('/') },
+  { label: 'Invest', href: blogHref('/') },
 ];
 
 export interface ListingData {
@@ -30,9 +30,9 @@ export function categoryListing(categorySlug: string): ListingData | undefined {
   return {
     title: category.title,
     description: category.description,
-    crumbs: [...ROOT_CRUMBS, { label: category.shortTitle, href: withBase(`/${category.slug}/`) }],
+    crumbs: [...ROOT_CRUMBS, { label: category.shortTitle, href: blogHref(`/${category.slug}/`) }],
     posts: getPostsByCategory(category.slug),
-    basePath: `/${category.slug}/`,
+    basePath: blogHref(`/${category.slug}/`),
     category: category.slug,
   };
 }
@@ -46,11 +46,11 @@ export function subcategoryListing(categorySlug: string, subSlug: string): Listi
     description: sub.description,
     crumbs: [
       ...ROOT_CRUMBS,
-      { label: category.shortTitle, href: withBase(`/${category.slug}/`) },
-      { label: sub.title, href: withBase(`/${category.slug}/${sub.slug}/`) },
+      { label: category.shortTitle, href: blogHref(`/${category.slug}/`) },
+      { label: sub.title, href: subcategoryHref(category.slug, sub.slug) },
     ],
     posts: getPostsBySubcategory(category.slug, sub.slug),
-    basePath: `/${category.slug}/${sub.slug}/`,
+    basePath: blogHref(`/${category.slug}/${sub.slug}/`),
     category: category.slug,
     sub: sub.slug,
   };
@@ -60,9 +60,9 @@ export function allPostsListing(): ListingData {
   return {
     title: 'All invest posts',
     description: 'Every guide in the Oriz Invest hub, newest first.',
-    crumbs: [...ROOT_CRUMBS, { label: 'All posts', href: withBase('/posts/') }],
+    crumbs: [...ROOT_CRUMBS, { label: 'All posts', href: blogHref('/posts/') }],
     posts: getAllPosts(),
-    basePath: '/posts/',
+    basePath: blogHref('/posts/'),
   };
 }
 

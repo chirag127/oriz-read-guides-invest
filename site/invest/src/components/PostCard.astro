@@ -1,7 +1,7 @@
 ---
 import { Badge, badgeVariants, Card, CardContent, CardFooter, cn } from '@chirag127/oriz-ui';
 import type { PostSummary } from '~/lib/content';
-import { categoryHref, postHref, subcategoryHref, withBase } from '~/lib/routes';
+import { categoryHref, postHref, subcategoryHref } from '~/lib/routes';
 import { getCategory, getSubcategory } from '~/lib/taxonomy';
 
 interface Props {
@@ -15,10 +15,10 @@ const sub = getSubcategory(post.category, post.subcategory);
   <CardContent>
     <div class="flex flex-wrap items-center gap-2 text-sm">
       {post.type === 'pillar' && <Badge>Pillar guide</Badge>}
-      {category && <a href={withBase(categoryHref(category.slug))} class={cn(badgeVariants({ variant: 'secondary' }), 'hover:underline')}>{category.shortTitle}</a>}
-      {category && sub && <a href={withBase(subcategoryHref(category.slug, sub.slug))} class="text-muted-foreground hover:text-foreground hover:underline">{sub.title}</a>}
+      {category && <a href={categoryHref(category.slug)} class={cn(badgeVariants({ variant: 'secondary' }), 'hover:underline')}>{category.shortTitle}</a>}
+      {category && sub && <a href={subcategoryHref(category.slug, sub.slug)} class="text-muted-foreground hover:text-foreground hover:underline">{sub.title}</a>}
     </div>
-    <h3 class="text-lg font-semibold leading-snug"><a href={withBase(postHref(post.slug))} class="underline-offset-4 group-hover:underline">{post.title}</a></h3>
+    <h3 class="text-lg font-semibold leading-snug"><a href={postHref(post)} class="underline-offset-4 group-hover:underline">{post.title}</a></h3>
     <p class="text-sm text-muted-foreground">{post.description}</p>
   </CardContent>
   <CardFooter className="flex-wrap gap-x-4 border-t text-sm text-muted-foreground"><span>{post.readingMinutes} min read</span><span>Checked {post.lastChecked}</span></CardFooter>

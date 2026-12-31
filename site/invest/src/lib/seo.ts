@@ -1,4 +1,3 @@
-import { BASE_PATH } from './taxonomy';
 
 export const SITE_URL = 'https://oriz.in/blog/invest/';
 
@@ -9,13 +8,11 @@ export const SITE = {
   description:
     'Plain-language, primary-sourced investing and personal finance guides for India (with global comparisons). No tips, no paid rankings.',
   locale: 'en_IN',
-  defaultOgImage: 'og-default.svg',
-  base: BASE_PATH,
+  defaultOgImage: '/blog/invest/og-default.svg',
 } as const;
 
 export function hubAbsoluteUrl(subpath = ''): string {
-  const clean = subpath.replace(/^\/+/, '');
-  const url = new URL(clean, SITE_URL);
+  const url = new URL(subpath || '/blog/invest/', 'https://oriz.in');
   if (!url.pathname.endsWith('/') && !/\.[a-z0-9]+$/i.test(url.pathname)) {
     url.pathname = `${url.pathname}/`;
   }

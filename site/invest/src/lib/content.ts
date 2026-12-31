@@ -4,6 +4,7 @@ import GithubSlugger from 'github-slugger';
 import matter from 'gray-matter';
 import * as v from 'valibot';
 import { CATEGORIES, getCategory, getSubcategory, HUB_SLUG, isCategorySlug } from './taxonomy';
+import { isP2p, postHref } from './routes';
 
 const CONTENT_DIR = resolve(process.cwd(), 'content');
 
@@ -30,6 +31,13 @@ const FrontmatterSchema = v.object({
   ymyl: v.boolean(),
   sensitive: v.boolean(),
   sources: v.array(v.pipe(v.string(), v.url())),
+  contentKind: v.optional(v.picklist(['guide', 'blog'])),
+  level: v.optional(v.picklist(['beginner', 'intermediate', 'advanced'])),
+  series: v.optional(v.object({
+    id: v.pipe(v.string(), v.minLength(1)),
+    title: v.pipe(v.string(), v.minLength(1)),
+    order: v.pipe(v.number(), v.integer(), v.minValue(1)),
+  })),
 });
 
 export type PostFrontmatter = v.InferOutput<typeof FrontmatterSchema>;
@@ -242,6 +250,7 @@ export function getAllPosts(): readonly PostRecord[] {
     return a.title.localeCompare(b.title);
   });
 
+  validateSeries(posts);
   cachedPosts = posts;
   return posts;
 }
@@ -260,8 +269,28 @@ export function getPostsBySubcategory(categorySlug: string, subcategorySlug: str
   );
 }
 
-export function getAllPostSlugs(): ReadonlySet<string> {
-  return new Set(getAllPosts().map((post) => post.slug));
+let cachedRoutes: ReadonlyMap<string, string> | undefined;
+export function getPostRoutes(): ReadonlyMap<string, string> {
+  return cachedRoutes ??= new Map(getAllPosts().map((post) => [post.slug, postHref(post)]));
+}
+
+export function validateSeries(posts: readonly PostSummary[]): void {
+  const groups = new Map<string, { title: string; orders: Set<number> }>();
+  for (const post of posts) {
+    if (!post.series) continue;
+    const { id, title, order } = post.series;
+    if (!id.trim() || !title.trim() || !Number.isInteger(order) || order < 1) throw new Error(`Invalid series in ${post.slug}`);
+    const group = groups.get(id) ?? { title, orders: new Set<number>() };
+    if (group.title !== title || group.orders.has(order)) throw new Error(`Conflicting series ${id} order/title in ${post.slug}`);
+    group.orders.add(order);
+    groups.set(id, group);
+  }
+}
+
+export function getP2pSeries(post: PostSummary): readonly PostRecord[] {
+  if (!isP2p(post) || !post.series) return [];
+  return getAllPosts().filter((p) => isP2p(p) && p.series?.id === post.series?.id)
+    .sort((a, b) => a.series!.order - b.series!.order);
 }
 
 /**

@@ -39,7 +39,7 @@ sources:
 - **Airdrops, staking rewards and crypto salary** are taxed at your slab rate when you receive them. Their value then becomes your cost.
 - Every transaction goes into **Schedule VDA** of ITR-2, or ITR-3 if you also have business income. ITR-1 cannot be used.
 
-The full rules, with old and new section numbers under the Income-tax Act 2025, are in the Tax hub's post [Crypto tax in India: the 30% VDA rule, 1% TDS and why losses never count](/blog/tax/crypto-tax-india-vda-30-percent/). This post is the investor's view: what the rules do to your returns and how to stay organised. It sits under the [crypto basics guide](../how-crypto-works/crypto-basics-india-risks.md).
+The full rules, with old and new section numbers under the Income-tax Act 2025, are in the Tax hub's post [Crypto tax in India: the 30% VDA rule, 1% TDS and why losses never count](https://oriz.in/blog/tax/crypto-tax-india-vda-30-percent/). This post is the investor's view: what the rules do to your returns and how to stay organised. It sits under the [crypto basics guide](../how-crypto-works/crypto-basics-india-risks.md).
 
 ## The rules in one table
 
@@ -84,6 +84,8 @@ You hold for two years and gain Rs 3,00,000 in one sale, with no other gains tha
 | VDA (crypto), any period | 93600 |
 | Listed shares, short term (20%) | 62400 |
 | Listed shares, long term (12.5% above Rs 1.25 lakh) | 22750 |
+
+Author's calculation: VDA tax is 30% of Rs 3,00,000 plus 4% cess. Listed-equity long-term tax is 12.5% of Rs 1,75,000 (the gain above the Rs 1.25 lakh yearly exemption) plus cess; short-term tax is 20% of Rs 3,00,000 plus cess. This assumes no other gains in the year and no surcharge.
 
 The VDA investor pays about four times the tax of a long-term equity investor on the same gain. Over many years, that difference compounds. A crypto holding needs a much higher pre-tax return just to match a plain equity index fund after tax.
 
@@ -145,7 +147,7 @@ India's regime is among the harshest for active traders, mainly because of the t
 
 ## Checklist
 
-1. Read the Tax hub's [VDA post](/blog/tax/crypto-tax-india-vda-30-percent/) before your first trade.
+1. Read the Tax hub's [VDA post](https://oriz.in/blog/tax/crypto-tax-india-vda-30-percent/) before your first trade.
 2. Start a transaction log on day one, with rupee values.
 3. Model after-tax returns, assuming losses will not help.
 4. Use an FIU-registered exchange and keep its statements.
@@ -157,10 +159,10 @@ Related: [Crypto in India explained](../how-crypto-works/crypto-basics-india-ris
 
 ## Sources
 
-- Income Tax Department and the e-filing portal for VDA tax, TDS and Schedule VDA.
-- FIU-IND notices on registration of virtual digital asset service providers.
-- OECD for the Crypto-Asset Reporting Framework.
-- IRS and GOV.UK for the US and UK comparisons.
-- National cybercrime portal for reporting fraud.
+- [Income Tax Department](https://www.incometaxindia.gov.in/) and the [e-filing portal](https://www.incometax.gov.in/iec/foportal/) for VDA tax, TDS and Schedule VDA.
+- [FIU-IND](https://fiuindia.gov.in/) notices on registration of virtual digital asset service providers.
+- [OECD](https://www.oecd.org/) for the Crypto-Asset Reporting Framework.
+- [IRS](https://www.irs.gov/filing/digital-assets) and [GOV.UK](https://www.gov.uk/capital-gains-tax) for the US and UK comparisons.
+- [National cybercrime portal](https://cybercrime.gov.in/) for reporting fraud.
 
 Last checked on 11 December 2026.

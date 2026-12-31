@@ -1,170 +1,160 @@
 ---
-title: "Checking a P2P lending platform in India before you lend: registration, partner apps, NPA data and the numbers that mislead"
-description: "A due-diligence guide to Indian peer-to-peer lending platforms that names no platform: how to confirm RBI NBFC-P2P registration, the difference between a licensed platform and a partner app, the platform types you will meet, how to read NPA and vintage data, why a young loan book shows zero defaults, and a comparison table you can fill in yourself."
+title: "Checking a P2P lending platform in India before you lend: registration, partner apps and loan-book data"
+description: "How to check the legal operator, escrow arrangements, fees, loan performance and continuity plans of an Indian P2P lending platform."
 slug: p2p-platform-checks-before-lending-india
 hub: invest
 category: gold-and-alternatives
 subcategory: p2p-lending
 tags: [p2p-lending, nbfc-p2p, rbi, due-diligence, npa, partner-apps, investor-protection]
 type: supporting
-tldr: "Only companies registered with the RBI as NBFC-P2P may run a peer-to-peer lending platform in India. Many apps that offer P2P lending are not platforms themselves but partners that route your money to a registered NBFC-P2P, so first find out which registered company actually holds your loans. Then read the platform's published performance data: the share of loans more than 90 days overdue, how it changes by loan age (vintage), and how much defaulted money is ever recovered. A young or fast-growing loan book can show near-zero defaults simply because its loans have not had time to fail. Ignore advertised target returns, assume a bad-year default rate, and remember that since August 2024 no platform may promise returns, offer early exit or guarantee your principal."
+contentKind: guide
+level: intermediate
+series:
+  id: p2p-lending
+  title: P2P lending from basics to due diligence
+  order: 5
+tldr: "Identify the registered NBFC-P2P behind any offer, examine the loan agreements and escrow arrangements, and compare mature loan cohorts, losses and recoveries rather than relying on a target return. A young book may have insufficient time to reveal credit problems; zero reported NPAs do not establish safety. Lenders bear loan losses and the RBI does not guarantee repayment."
 author: Chirag Singhal
-published: 2026-12-11
-updated: 2026-12-11
-lastChecked: 2026-12-11
+published: 2026-12-31
+updated: 2026-12-31
+lastChecked: 2026-12-31
 ymyl: true
 sensitive: false
 sources:
-  - https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12721
-  - https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=11137
-  - https://www.rbi.org.in/
-  - https://cms.rbi.org.in/
-  - https://sachet.rbi.org.in/
-  - https://cybercrime.gov.in/
-  - https://www.fca.org.uk/
+  - https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934
+  - https://www.rbi.org.in/scripts/BS_NBFCList.aspx
+  - https://rbidocs.rbi.org.in/rdocs/content/PDFs/List_of_NBFCs_and_ARCs_registered_with_the_RBI.PDF
+  - https://rbidocs.rbi.org.in/rdocs/content/PDFs/List_of_NBFCs_and_ARCs_whose_CoR_has_been_cancelled_by_the_RBI.PDF
+  - https://www.fca.org.uk/publication/policy/ps19-14.pdf
 ---
 
 > [!WARNING]
 > **Not investment advice**
 >
-> This post explains how to check a P2P lending platform. It deliberately names no platform, app or company, and it does not rank or recommend any of them. Figures that platforms publish change every month and are not audited by this site. You can lose part or all of the money you lend. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+> This guide does not review or recommend a platform. P2P loans can lose part or all of their principal. Public disclosures may be incomplete or stale, and this guide does not independently audit them.
 
 ## In short
 
-- **Registration is the first filter.** Only RBI-registered **NBFC-P2P** companies may run a P2P lending platform. Check the RBI's list yourself.
-- **Many apps are partners, not platforms.** A wallet, card or investing app may offer "P2P" by routing your money to a registered NBFC-P2P. Find out which company holds your loans.
-- **Read the platform's own disclosures.** Since the August 2024 amendment, platforms must publish portfolio performance, including the share of NPAs and their ageing.
-- **Zero defaults usually means a young book,** not a safe one.
-- **Target returns are marketing.** The return you keep is the rate minus fees, minus defaults, minus tax.
+- A peer-to-peer (P2P) platform matches lenders and borrowers. In India, an NBFC-P2P is a company registered by the RBI to operate such a platform; a loan made through it is not a bank deposit.
+- Identify the legal operator behind any app and verify its registration and status using RBI lists. Registration is a necessary check, not a guarantee of repayment.
+- Read the agreement, fees, bank-trustee escrow arrangements, loss history and continuity plan. The RBI's **28 November 2025 Master Direction** is the current direction discussed here, not the repealed earlier direction.
+- A young or rapidly growing book can have a low reported NPA ratio because much of its lending has not aged enough to reveal problems. It can also have defaults; zero is not inevitable and is not proof of safety.
+- Assess your own dated cash flows after fees, losses, recoveries and applicable taxes; a target is not a realised return.
 
-This post builds on [P2P lending in India after the RBI rules](p2p-lending-india-rbi-rules.md), which explains the regulation, caps and return arithmetic.
+This is part 5 of an optional series. [Part 3: India’s RBI rules](p2p-lending-india-rbi-rules.md) explains the limits; [part 4: the loan lifecycle and escrow](p2p-loan-lifecycle-escrow.md) follows the money. Neither is required to use this checklist.
 
 ## Step 1: Confirm registration on the RBI's own list
 
-Do not rely on a logo or a "RBI registered" badge in an app.
+Do not rely on a logo or a registration badge in an app. Use the [RBI NBFC lists index](https://www.rbi.org.in/scripts/BS_NBFCList.aspx), then inspect both the linked [registered entities list](https://rbidocs.rbi.org.in/rdocs/content/PDFs/List_of_NBFCs_and_ARCs_registered_with_the_RBI.PDF) and [cancelled registration list](https://rbidocs.rbi.org.in/rdocs/content/PDFs/List_of_NBFCs_and_ARCs_whose_CoR_has_been_cancelled_by_the_RBI.PDF). The index consulted was dated 30 September 2026; check the current publication and its date when making a decision.
 
-1. Go to rbi.org.in and open the list of registered NBFCs, filtered to the NBFC-P2P category.
-2. Note the **legal company name** and **registration number**. Brand names often differ from legal names.
-3. Match these with the company name in the app's terms, the loan agreement and the escrow details.
-4. If you cannot find the company, it is not a regulated P2P platform. Treat any offer as a red flag.
+1. Find the **legal company name**, registration number and NBFC-P2P classification, not just an app or brand name.
+2. Match that identity against the loan agreement, platform terms and escrow information. Ask the operator to explain any mismatch.
+3. Check for cancellation or changes and verify uncertainty with the RBI or the operator before sending money. Absence from a particular list or an unresolved name match is a reason to pause, not proof by itself of fraud.
 
-The RBI's **Sachet** portal also lists entities and lets you report unauthorised deposit-taking or lending schemes.
+No individual company entry or current platform status was verified for this article. The register establishes status, not the quality of a particular loan book.
 
 ## Step 2: Work out who actually holds your money
 
-You will meet three kinds of offering:
-
-| Type | What it is | What to check |
+| Doorway | Role | Questions to ask |
 | --- | --- | --- |
-| Registered NBFC-P2P platform | The licensed company that matches lenders and borrowers and services the loans | Registration, escrow bank and trustee, fee schedule, published performance |
-| Partner app | A fintech app that onboards you and passes your money to a registered NBFC-P2P | Which NBFC-P2P is the lending platform, whose name is on your loan agreement, and who handles complaints |
-| Unregistered "lending" scheme | An app, Telegram group or company that pools money and promises fixed returns | Not regulated as P2P at all; often a deposit scheme or fraud |
+| Registered NBFC-P2P | Operates the matching and servicing platform | What is its legal identity, registration, fee schedule and continuity plan? |
+| Partner app | May introduce or onboard users for a separate platform | Which NBFC-P2P operates the marketplace? Whose terms and complaint process apply? |
+| Unverified offer | Claims to arrange loans or returns without a clear operator | Who is the legal operator, and can its status and agreements be independently verified? |
 
-Whichever doorway you use, there are three parties with three different promises:
+The **borrower** owes under the loan agreement; the **NBFC-P2P** is an intermediary, not a guarantor of the borrower's credit risk. The direction requires distinct escrow accounts operated by a bank-promoted trustee for lender and borrower funds. Escrow controls how money moves; it does not make a loan safe or guarantee collection. See [RBI direction, paragraphs 22 and 37–38](https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934).
 
-- **The borrower** owes you money under the loan agreement. Your claim runs against the borrower.
-- **The platform** is an intermediary licensed to run the marketplace: it onboards, matches, services and collects. It is **not** the borrower's guarantor and owes you no repayment of its own.
-- **The escrow trustee bank** keeps lender and borrower money separate from the platform's own funds. Escrow limits mixing of funds; it does not add a guarantee.
+Ask for the agreement and the route taken by money before lending. Matching, lender approval and signed agreements must precede disbursement under paragraph 34. Money in the escrow accounts must not remain there beyond **T+1 bank working day**, a requirement effective from 15 November 2024; it is not a promise that a lender can withdraw outstanding loan principal on demand. The direction also bars replacing one lender with another using the latter's funds. See paragraphs 22 and 34–38.
 
-So a default is pursued through the loan contract and the platform's collection process, not through any promise by the platform. If the platform itself fails, the loans still exist between lenders and borrowers, but collection may slow or stop while servicing is transferred. Read the loan agreement and the platform's business continuity terms for what happens then. The RBI's exposure caps (Rs 50,000 per borrower, Rs 50 lakh across platforms) are a direct statement that the lender, not the platform, carries the default risk.
-
-Partner apps are not illegal. But your loans, defaults and recovery sit with the registered platform behind them. Before August 2024, some partner apps marketed P2P as a fixed-return product with instant withdrawal. Those features are now banned, so any app that still promises them is breaking the rules or misdescribing the product.
-
-```mermaid
-flowchart LR
-  U[You] -- invest via --> A[Partner app]
-  A -- routes money to --> P[Registered NBFC-P2P]
-  U -- or directly --> P
-  P -- escrow at a bank --> E[Lender and borrower escrow accounts]
-  E --> B[Borrowers]
-  X[Unregistered scheme] -. not P2P, avoid .-> U
-```
+If the operator fails, the contractual loans do not automatically become deposits or a debt of the platform. Servicing and collection may be disrupted: ask who has the records and authority to collect and distribute payments, how a replacement servicer would be appointed and how lenders would be informed. The direction addresses business continuity and third-party servicing in paragraphs 56 and 58.
 
 ## Step 3: Understand the platform types you will meet
 
-Registered platforms differ by who they lend to. The type tells you more about risk than any rate.
+Different interfaces and borrower groups call for different questions. These are analytical categories, not a list of verified providers or a claim that any particular product is permitted.
 
-| Platform focus | Typical loans | Main risk | What the published data should show |
-| --- | --- | --- | --- |
-| Mass-market personal loans | Small unsecured loans to salaried or self-employed borrowers, often automatically spread | Defaults rise in a downturn; large books may loosen credit filters as they grow | NPA by vintage, ageing buckets, recovery rates |
-| Manual-selection marketplaces | Lender picks borrowers by grade | Concentration in a few weak borrowers; higher grades of risk pay more because they fail more | Default rates by grade |
-| Short-term business or merchant loans | Working capital for days or weeks | Losses can appear suddenly if the merchant data source or partner fails | Rollover rates, losses over full cycles |
-| Social-impact lending | Low-interest loans to farmers, artisans or women entrepreneurs through field partners | Very low returns; the "return" is partly social | Repayment rates, field partner quality |
-| New entrants | Recently registered platforms | Little history; the book has not been through a bad year | How many loans have reached full term |
+| Approach | What to examine |
+| --- | --- |
+| Lender selects loans | Available borrower information, concentration by borrower and whether selection is genuinely under the lender's control |
+| Automated matching | Matching criteria, required lender approval, ability to decline and concentration across borrowers and cohorts |
+| Consumer or business borrowers | Eligibility, loan maturity, borrower mix and whether published losses cover the loans offered to you |
+| Young platform or fast-growing book | How long cohorts have been observed and how much has reached maturity |
+| Offer through a partner app | Operator identity, actual contract, fee recipients and responsibility for complaints and servicing |
+
+Under paragraph 22, NBFC-P2P loans must be clean and unsecured, and the lender bears the entire loss of principal or interest or both. Ask for evidence rather than treating a product label or an interest rate as a risk grade.
 
 ## Step 4: Read the performance numbers correctly
 
-Platforms publish factsheets and dashboards. Read them with these questions:
+The RBI direction defines a non-performing asset (NPA) as a loan on which principal or interest is overdue **more than 90 days** (paragraph 7). Paragraph 40 requires monthly disclosure including NPAs and their age segregation, lender losses of principal and interest, and other information about the business model and methodology. Ask for more detail where the required aggregate does not answer your question; do not assume every requested breakdown is mandatory or available.
 
-| Metric | What it means | How it misleads |
+| Measure | What to ask | Limitation |
 | --- | --- | --- |
-| Gross NPA share | Loans more than 90 days overdue, as a share of the book | A fast-growing book has many new loans that have not yet failed, which dilutes the ratio |
-| NPA by vintage | Defaults among loans made in the same month or quarter, tracked over their life | The honest view; if it is not published, ask why |
-| Ageing buckets (30, 60, 90, 180+ days) | Early warning of future NPAs | A rising 30 to 60 day bucket today becomes NPA tomorrow |
-| Recovery rate | Share of defaulted money ever collected | Recoveries on small unsecured loans are usually low and slow |
-| "Target" or "expected" return | The rate borrowers pay, before losses | Not a return; it ignores defaults, fees and tax |
-| Disbursement totals | Money lent since launch | Says nothing about how much came back |
+| NPA share | What is the numerator, denominator and reporting date? Is it measured by outstanding value or loan count? | A snapshot can be diluted by new lending; an NPA is not necessarily the final loss. |
+| Ageing | How much is overdue in each stated bucket, and how do buckets change? | Some late loans may cure; others may deteriorate. Early arrears do not all become NPAs. |
+| Vintage or cohort | For loans originated in the same period, how do arrears and losses develop at comparable ages? | An immature cohort cannot establish its full-life loss; comparisons need consistent definitions. |
+| Recoveries | How much was recovered, when and after what collection costs? | A recovery rate without a time horizon or denominator can conceal unresolved loans. |
+| Target or expected return | Which cash flows, fees, defaults, recoveries and taxes are assumed? | An estimate is not a guarantee or your realised return. |
+| Total disbursements | How much was lent and how much remains outstanding? | The cumulative amount lent says little on its own about losses or lender returns. |
+
+The UK's [FCA policy statement PS19/14, section 2.36](https://www.fca.org.uk/publication/policy/ps19-14.pdf) discusses expected and actual default rates by risk category and actual returns against targets. It is useful context for comparing disclosures, not an Indian legal requirement.
 
 ### Why a new book shows zero defaults
 
-A loan is usually classed as an NPA only after 90 days overdue. A platform that started lending six months ago, or that doubled its book last year, has many loans that are simply too young to have failed. Its NPA ratio will look excellent until those loans age. Compare platforms only on loans of the same age, and treat "0% NPA" from a new entrant as "no data yet".
+The heading describes a **possible** result, not a rule: new books can have defaults or overdue loans, and reported zero defaults depend on the platform's definition and measurement. In particular, an NPA requires principal or interest to be more than 90 days overdue under the RBI definition. A loan not yet old enough to cross that threshold cannot yet be an NPA on that basis, but it may already have missed a payment. A six-month-old platform can have loans old enough to become NPAs.
+
+Rapid new lending can also make an aggregate ratio look low by increasing the denominator. Compare cohorts at the same age, distinguish arrears from the platform's definition of default and the RBI NPA threshold, and ask how much has matured. A reported 0% is an observed statistic for its stated period and definition, not proof of future safety or necessarily no data at all.
 
 ## Step 5: Fill in your own comparison table
 
-Instead of trusting a ranking, copy this table and fill it from each platform's own disclosures and agreements.
+Copy this table and fill it from current disclosures, agreements and answers from the operator. An unanswered item is a gap, not a favourable result.
 
 | Check | Platform A | Platform B |
 | --- | --- | --- |
-| Legal name and RBI registration number | | |
-| Do I invest directly or through a partner app? | | |
-| Escrow bank and trustee named? | | |
-| Fees (upfront, servicing, on recovery) | | |
-| NPA by vintage published? | | |
-| Worst vintage loss so far | | |
-| Recovery rate on defaulted loans | | |
-| Typical loan tenure | | |
-| Borrower type and grades | | |
-| Complaint process and grievance officer | | |
+| Legal operator, RBI registration and status date | | |
+| Direct or through a partner; parties to the loan | | |
+| Escrow bank, trustee and money-flow explanation | | |
+| Fees, basis and when charged | | |
+| NPA numerator, denominator, ageing and reporting date | | |
+| Comparable cohort losses and maturity | | |
+| Recovery amounts, timing and costs | | |
+| Borrower concentration and remaining loan terms | | |
+| Continuity, records and replacement servicing | | |
+| Grievance officer and complaint process | | |
 
-Then model your return as: gross rate, minus fees, minus a bad-year default rate (use the worst vintage, not the average), minus slab-rate tax on interest. If the result is close to a bank FD, the extra risk is not paying you.
+For each candidate, use dated cash flows to estimate gross interest, fees, principal losses and recovery timing under several clearly labelled scenarios. Then consider tax separately using current rules applicable to your circumstances; the supplied sources do not establish a blanket deduction or set-off for loan losses. A worst historical cohort can inform a scenario but is not necessarily the worst future outcome. See [part 6: net returns and losses](p2p-net-returns-losses.md).
 
 ## Red flags
 
-- "Guaranteed", "fixed" or "assured" returns.
-- Instant withdrawal or early-exit promises.
-- "Principal protection" or loss-cover pools.
-- No registered NBFC-P2P name anywhere in the terms.
-- Money paid to a personal account or a non-escrow company account.
-- Referral bonuses for bringing in new lenders.
-- "Buyback", "assured exit", "sponsor support" or "capital protection" from a group company or partner.
+- A promise of guaranteed return, principal protection or an unconditional exit from an outstanding loan.
+- An operator's legal name or registration status that cannot be verified, or an unexplained mismatch with the agreement.
+- Instructions to send funds outside the stated escrow process, or a missing trustee or bank identity.
+- A headline return with no assumptions, dated cash flows, fee schedule or loss history.
+- A very young aggregate book presented as proof that lending cannot go bad.
+- No clear grievance contact, servicing arrangements or plan for accessing loan records if the platform fails.
 
 ### Why an assured return here is easy to test
 
-The RBI's NBFC-P2P directions bar a platform from guaranteeing returns, providing credit enhancement, promising liquidity or lending on its own account. That makes any assured-return P2P offer simple to judge: the promise cannot legally be made, so the offer is either misdescribing an ordinary unsecured loan or running outside the P2P framework. A guarantee is also an unfunded liability: if the platform cannot legally carry the risk, nothing stands behind the promise. A third party that appears to stand behind the loans raises a further question, because the platform may not use one to create credit enhancement indirectly. The right test is not to try it with money but to ask: what happens on the first missed payment, and in whose name is my loan? Check the RBI's list of registered NBFC-P2P companies and its Sachet portal for alerts.
+Ask for the exact promise in writing and identify who makes it. Under [RBI direction paragraphs 22 and 46](https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934), an NBFC-P2P cannot provide credit enhancement or a credit guarantee, directly or indirectly, or assure recovery; lenders must be told they may lose their entire principal. The RBI itself does not assure repayment (paragraph 50). A promise of principal protection or assured recovery conflicts with these safeguards and warrants investigation before any money is sent. Do not infer that a separate party can make an otherwise prohibited arrangement safe.
 
-If you lost money to an unregistered scheme, report it on cybercrime.gov.in or call 1930. For a registered NBFC-P2P, complain to the company first and then on the RBI's complaint portal, cms.rbi.org.in. See also [investment scams and red flags in India](../../investor-toolkit/finfluencer-and-tip-red-flags/investment-scams-red-flags-india.md).
+For a grievance, complain to the platform first and keep the complaint and response. Paragraphs 51–52 provide for escalation to the RBI's Customer Education and Protection Department if the platform does not resolve the complaint within one month; consult the direction and current RBI complaint instructions for the applicable process. Do not assume a complaint will recover a bad loan.
 
 ## India and the world
 
-In the UK, the FCA tightened P2P marketing to everyday investors after several platforms failed or stopped serving retail lenders, and requires appropriateness checks. In the US, consumer P2P notes are registered securities and the large early platforms moved away from retail lenders. In every market, the lesson has been the same: published performance, not advertised returns, tells you what lenders actually earned.
+India's direction applies to NBFC-P2Ps and puts loan credit losses on lenders. The UK's FCA describes P2P platforms as matching lenders with consumers or businesses and identifies default, liquidity and platform failure risks in [PS19/14, sections 1.6–1.10](https://www.fca.org.uk/publication/policy/ps19-14.pdf). UK rules and protections are not interchangeable with India's. The comparison is about risk and disclosure, not a ranking of markets or providers.
 
 ## Checklist
 
-1. Find the platform on the RBI's NBFC-P2P list.
-2. Identify which registered company holds your loans.
-3. Read NPA by vintage, ageing and recovery data.
-4. Treat young-book "0% NPA" as no data.
-5. Fill in the comparison table yourself.
-6. Model the return with a bad-year default rate and tax.
-7. Keep P2P to a small share of your portfolio, within the Rs 50 lakh overall cap.
+1. Verify the legal operator and registration status against current RBI sources.
+2. Identify the borrower, intermediary, partner and escrow trustee in the actual documents.
+3. Read fees and approval terms; confirm that an exit or recovery is not being presented as guaranteed.
+4. Compare NPA and arrears definitions, cohort ages, losses and recovery timing.
+5. Record unanswered questions and consider whether servicing can continue after platform failure.
+6. Model dated cash flows and applicable tax assumptions, and consider whether you can bear loss and illiquidity.
 
-Related: [P2P lending in India after the RBI rules](p2p-lending-india-rbi-rules.md), [Alternative investments and high-return claims](../unlisted-and-pre-ipo/alternative-investments-high-return-claims-india.md) and the Tax hub's [P2P lending interest tax guide](/blog/tax/p2p-lending-interest-tax/).
+The direction sets aggregate exposure and maturity limits; see [part 3](p2p-lending-india-rbi-rules.md). For deeper interpretation, continue to [part 6: net returns and losses](p2p-net-returns-losses.md) or [part 7: vintages, defaults and recoveries](p2p-vintages-defaults-recoveries.md). These are optional reading, not prerequisites.
 
 ## Sources
 
-- RBI notification of 16 August 2024 amending the NBFC-P2P directions, and the NBFC-P2P Master Direction.
-- RBI list of registered NBFCs (NBFC-P2P category), Sachet portal and Complaint Management System.
-- National cybercrime portal for reporting fraud.
-- FCA for the UK comparison.
+- [RBI Master Direction — Non-Banking Financial Company – Peer to Peer Lending Platform, 28 November 2025](https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934), especially paragraphs 7, 22–24, 34–40, 46, 50–52, 56 and 58.
+- [RBI NBFC lists index](https://www.rbi.org.in/scripts/BS_NBFCList.aspx), including registered and cancelled certificates. The index consulted was dated 30 September 2026; no individual operator was verified.
+- [FCA PS19/14, Loan-based and investment-based crowdfunding platforms](https://www.fca.org.uk/publication/policy/ps19-14.pdf), June 2019, sections 1.6–1.10 and 2.36, for UK context only.
 
-Last checked on 11 December 2026.
+Last checked on 31 December 2026 against the listed sources for the regulatory and comparative statements above. This is not a verification of current platform data, tax treatment or every applicable law.

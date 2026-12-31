@@ -4,7 +4,7 @@ import PostCard from '~/components/PostCard.astro';
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import { getAllPosts, getCategoryCounts } from '~/lib/content';
 import { breadcrumbLd, webSiteLd } from '~/lib/jsonld';
-import { categoryHref, withBase } from '~/lib/routes';
+import { categoryHref, blogHref } from '~/lib/routes';
 import { SITE } from '~/lib/seo';
 import { CATEGORIES } from '~/lib/taxonomy';
 
@@ -37,7 +37,7 @@ const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,
     <ul class:list={['mt-3', grid]}>
       {CATEGORIES.map((c) => (
         <li>
-          <a href={withBase(categoryHref(c.slug))} class="block h-full">
+          <a href={categoryHref(c.slug)} class="block h-full">
             <Card size="sm" className="h-full transition-colors hover:bg-muted">
               <CardContent>
                 <p class="text-sm text-muted-foreground">{counts.get(c.slug) ?? 0} posts · {c.subcategories.length} topics</p>
@@ -51,7 +51,7 @@ const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,
     </ul>
   </section>
   <section id="latest" class="mt-10 scroll-mt-4">
-    <div class="flex items-end justify-between gap-4"><h2 class="text-xl font-semibold">Latest posts</h2><a href={withBase('/posts/')} class="text-sm font-medium underline-offset-4 hover:underline">All posts</a></div>
+    <div class="flex items-end justify-between gap-4"><h2 class="text-xl font-semibold">Latest posts</h2><a href={blogHref('/posts/')} class="text-sm font-medium underline-offset-4 hover:underline">All posts</a></div>
     <ul class:list={['mt-3', grid]}>{latest.map((p) => <li><PostCard post={p} /></li>)}</ul>
   </section>
 </BaseLayout>

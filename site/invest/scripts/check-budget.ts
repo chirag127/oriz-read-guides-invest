@@ -4,7 +4,7 @@
 // Measurement rule (same as oriz-documents/scripts/check-budget.ts):
 // - First-load JS = every <script src="*.js"> plus every <link rel="preload|modulepreload" href="*.js">
 //   on the page, plus the static ES imports they pull in, followed recursively and deduplicated per page.
-// - URLs under /blog/invest/_astro/ (the Next.js basePath) map to files under dist/_astro/.
+// - URLs under /blog/invest/_astro/ map directly beneath dist/blog/invest/_astro/.
 // - <script nomodule> is skipped: modern browsers never load it.
 // - Inline <script> bodies count too, except JSON (application/ld+json, JSON data) and the Next.js RSC
 //   payload (not used by Astro).
@@ -55,7 +55,7 @@ function toOutPath(url: string): string | null {
   if (!path.endsWith('.js')) return null;
   const prefix = PREFIXES.find((p) => path.startsWith(p));
   if (!prefix) return null;
-  return join(out, path.slice(BASE_PATH.length + 1));
+  return join(out, path.slice(1));
 }
 
 const STATIC_IMPORT = /(?:\bfrom|\bimport)\s*["'](\.{1,2}\/[^"']+\.js)["']/g;

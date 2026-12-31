@@ -1,0 +1,38 @@
+---
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import PostCard from '~/components/PostCard.astro';
+import { getAllPosts } from '~/lib/content';
+import { isP2p } from '~/lib/routes';
+const posts=getAllPosts().filter(isP2p);
+const ids=[...new Set(posts.flatMap(p=>p.series ? [p.series.id] : []))];
+const standalone=posts.filter(p=>!p.series);
+---
+<BaseLayout title="P2P lending guides">
+  <div class="space-y-10 sm:space-y-12">
+    <header class="space-y-3">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">P2P lending guides</h1>
+      <p class="text-muted-foreground">Learn the risks, rules and due diligence before lending.</p>
+    </header>
+    {ids.map(id => {
+      const series = posts.filter(p => p.series?.id === id).sort((a, b) => a.series!.order - b.series!.order);
+      return <section class="space-y-5">
+        <div class="space-y-2">
+          <h2 class="text-2xl font-semibold tracking-tight">{series[0]!.series!.title}</h2>
+          <p class="text-sm text-muted-foreground">The series order is optional; each article stands alone.</p>
+        </div>
+        <ol class="grid list-none gap-4 p-0 sm:gap-6 lg:grid-cols-2">
+          {series.map(p => <li value={p.series!.order} class="flex min-w-0 items-start gap-3">
+            <span aria-hidden="true" class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-muted text-sm font-semibold">{p.series!.order}</span>
+            <div class="min-w-0 flex-1"><PostCard post={p}/></div>
+          </li>)}
+        </ol>
+      </section>;
+    })}
+    {standalone.length > 0 && <section class="space-y-5">
+      <h2 class="text-2xl font-semibold tracking-tight">More P2P guides</h2>
+      <ul class="grid list-none gap-4 p-0 sm:gap-6 lg:grid-cols-2">
+        {standalone.map(p => <li class="min-w-0"><PostCard post={p}/></li>)}
+      </ul>
+    </section>}
+  </div>
+</BaseLayout>

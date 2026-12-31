@@ -66,7 +66,7 @@ The SEBI (Mutual Funds) Regulations, 2026 split the expense ratio into a base ex
 
 ## The maths over time
 
-Take a Rs 10,000 monthly SIP. Assume the direct plan earns 11% a year after its costs, and the regular plan earns 10.2%, a gap of 0.8 points. These are round numbers chosen to show the effect, not a forecast for any fund.
+Take a Rs 10,000 monthly SIP. Assume the direct plan earns 11% a year after its costs, and the regular plan earns 10.2%, a gap of 0.8 points. The author's calculation uses monthly compounding and invests each SIP at the start of the month. These are round numbers chosen to show the effect, not a forecast for any fund.
 
 | Years | Direct plan value | Regular plan value | Gap | Gap as share of direct |
 | --- | --- | --- | --- | --- |
@@ -180,9 +180,9 @@ Related: [SIP timing: the myth and the maths](../sip-and-portfolio-review/sip-ti
 ## Sources
 
 - SEBI circular of September 2012 on direct plans (effective 1 January 2013).
-- SEBI (Mutual Funds) Regulations, 2026 on expense ratio structure.
-- AMFI scheme data and AMC expense ratio disclosures.
-- SEBI investor education page on tax; AMC tax reckoners for 2026-27.
+- [SEBI (Mutual Funds) Regulations, 2026](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf) on expense ratio structure.
+- [AMFI](https://www.amfiindia.com/mutual-fund) scheme data and AMC expense ratio disclosures.
+- SEBI investor education page on tax; [AMC tax reckoner for 2026-27](https://www.sbimf.com/docs/default-source/pdf/sbi-mf-tax-reckoner-fy-2026-27.pdf).
 - SEBI (Investment Advisers) Regulations, 2013.
 - FCA page on the Retail Distribution Review. ESMA pages on MiFID II investor protection.
 

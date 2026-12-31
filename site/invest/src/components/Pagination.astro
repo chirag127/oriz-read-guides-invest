@@ -1,6 +1,6 @@
 ---
 import { buttonVariants, cn } from '@chirag127/oriz-ui';
-import { listingPageHref, withBase } from '~/lib/routes';
+import { listingPageHref } from '~/lib/routes';
 
 interface Props {
   basePath: string;
@@ -15,12 +15,12 @@ const num = (p: number) => cn(buttonVariants({ variant: p === currentPage ? 'def
 ---
 {totalPages > 1 && (
   <nav aria-label="Pagination" class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t pt-6">
-    {currentPage > 1 ? <a class={nav} href={withBase(listingPageHref(basePath, currentPage - 1))}>Previous</a> : <span class={disabled} aria-disabled="true">Previous</span>}
+    {currentPage > 1 ? <a class={nav} href={listingPageHref(basePath, currentPage - 1)}>Previous</a> : <span class={disabled} aria-disabled="true">Previous</span>}
     <ol class="flex flex-wrap items-center gap-1">
       {pages.map((p) => (
-        <li><a href={withBase(listingPageHref(basePath, p))} aria-current={p === currentPage ? 'page' : undefined} class={num(p)}>{p}</a></li>
+        <li><a href={listingPageHref(basePath, p)} aria-current={p === currentPage ? 'page' : undefined} class={num(p)}>{p}</a></li>
       ))}
     </ol>
-    {currentPage < totalPages ? <a class={nav} href={withBase(listingPageHref(basePath, currentPage + 1))}>Next</a> : <span class={disabled} aria-disabled="true">Next</span>}
+    {currentPage < totalPages ? <a class={nav} href={listingPageHref(basePath, currentPage + 1)}>Next</a> : <span class={disabled} aria-disabled="true">Next</span>}
   </nav>
 )}

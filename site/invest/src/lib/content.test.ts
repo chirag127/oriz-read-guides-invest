@@ -5,7 +5,7 @@ import {
   countProseWords,
   extractFaqs,
   extractHeadings,
-  getAllPostSlugs,
+  getPostRoutes,
   getAllPosts,
   getPostBySlug,
   getPostsByCategory,
@@ -14,7 +14,7 @@ import {
 import { buildGlossaryMatchers, GLOSSARY } from '~/lib/glossary';
 import { paginate } from '~/lib/pagination';
 import { remarkGlossaryTerms, remarkMermaidBlocks } from '~/lib/remark';
-import { resolveContentHref, withBase } from '~/lib/routes';
+import { resolveContentHref, blogHref } from '~/lib/routes';
 import { CATEGORIES, getCategory, getSubcategory } from '~/lib/taxonomy';
 
 describe('taxonomy and content', () => {
@@ -98,17 +98,16 @@ describe('headings, FAQs, pagination, glossary and route helpers', () => {
   });
 
   it('rewrites legacy /blog/<slug>/ links for posts in this hub', () => {
-    const slugs = getAllPostSlugs();
+    const slugs = getPostRoutes();
     expect(resolveContentHref('/blog/mutual-funds-india-guide/', slugs)).toEqual({
       kind: 'internal',
-      href: '/mutual-funds-india-guide/',
+      href: '/blog/invest/mutual-funds-india-guide/',
     });
     expect(resolveContentHref('/blog/tax/', slugs)).toEqual({
       kind: 'site',
-      href: 'https://oriz.in/blog/tax/',
+      href: '/blog/tax/',
     });
-    expect(withBase('/posts/')).toBe('/blog/invest/posts/');
-    expect(withBase('/blog/invest/posts/')).toBe('/blog/invest/posts/');
+    expect(blogHref('/posts/')).toBe('/blog/invest/posts/');
   });
 
   it('builds glossary matchers and finds posts by category', () => {

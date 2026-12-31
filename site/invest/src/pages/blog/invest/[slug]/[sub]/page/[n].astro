@@ -3,7 +3,7 @@ import ListingPage from '~/layouts/ListingPage.astro';
 import { subcategoryListing, subcategoryPageParams } from '~/lib/listing';
 
 export function getStaticPaths() {
-  return subcategoryPageParams().map((params) => ({ params }));
+  return subcategoryPageParams().filter((params) => !(params.slug === 'gold-and-alternatives' && params.sub === 'p2p-lending')).map((params) => ({ params }));
 }
 const { slug, sub, n } = Astro.params;
 const listing = subcategoryListing(slug as string, sub as string)!;

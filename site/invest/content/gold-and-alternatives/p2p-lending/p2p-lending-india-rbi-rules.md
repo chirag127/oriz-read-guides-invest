@@ -1,221 +1,144 @@
 ---
 title: "P2P lending in India after the RBI rules: how it works, the real return and the risks"
-description: "Peer-to-peer lending platforms are RBI-regulated NBFCs, but lending through them is not a deposit. What the August 2024 RBI amendment changed, the exposure caps, how defaults and tax eat the advertised return, and a checklist before you lend."
+description: "Understand the 2025 RBI directions for NBFC-P2P platforms, exposure limits, escrow, disclosures and the risks borne by lenders."
 slug: p2p-lending-india-rbi-rules
 hub: invest
 category: gold-and-alternatives
 subcategory: p2p-lending
 tags: [p2p-lending, nbfc-p2p, rbi, default-risk, npa, alternatives, fixed-income]
 type: supporting
-tldr: "P2P platforms in India are RBI-registered NBFC-P2Ps that match lenders with borrowers. Since the RBI's 16 August 2024 amendment they may not promise assured returns, offer early-exit liquidity or provide any credit guarantee, and money cannot sit in escrow beyond T+1. A lender may put at most Rs 50 lakh across all platforms and Rs 50,000 into one borrower. The lender bears every default, interest is taxed at slab rate, and losses are generally not deductible, so a 12% headline can shrink to a low single-digit return after defaults and tax in a bad year."
+contentKind: guide
+level: beginner
+series:
+  id: p2p-lending
+  title: P2P lending from basics to due diligence
+  order: 3
+tldr: "An RBI-registered NBFC-P2P is an intermediary, not a guarantor of your loans. The 2025 directions set exposure caps and disclosure rules, require separate bank-trustee escrow accounts and limit how long funds can remain in escrow. Lenders bear the risk of losing principal; advertised interest is not a realised return."
 author: Chirag Singhal
-published: 2026-12-11
-updated: 2026-12-11
-lastChecked: 2026-12-11
+published: 2026-12-31
+updated: 2026-12-31
+lastChecked: 2026-12-31
 ymyl: true
 sensitive: false
 sources:
-  - https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12721
-  - https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=11137
-  - https://www.rbi.org.in/
-  - https://cms.rbi.org.in/
-  - https://www.incometaxindia.gov.in/
-  - https://www.fca.org.uk/
-  - https://www.sec.gov/
+  - https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934
+  - https://www.rbi.org.in/scripts/BS_NBFCList.aspx
+  - https://www.fca.org.uk/publication/policy/ps19-14.pdf
 ---
 
 > [!WARNING]
 > **Not investment advice**
 >
-> This post explains how P2P lending is regulated and how its returns work. It does not recommend or review any platform. The author, Chirag Singhal, is not a SEBI-registered investment adviser. You can lose part or all of the money you lend. Rules were last checked on 11 December 2026.
+> This guide explains the rules and risks, not a recommendation or platform review. You can lose all the principal you lend.
 
 ## In short
 
-- A P2P platform matches people who want to lend with people who want to borrow. In India such platforms must be registered with the RBI as **NBFC-P2P** companies.
-- The platform is regulated. **Your loan is not a deposit.** There is no deposit insurance and no guarantee.
-- The RBI's amendment of **16 August 2024** banned assured-return marketing, liquidity or early-exit options, and any credit enhancement or guarantee. Money may not stay in escrow accounts beyond **T+1** (in force from 15 November 2024).
-- Caps: a lender's total across all platforms is **Rs 50 lakh**; above **Rs 10 lakh** the lender needs a net worth certificate from a chartered accountant. One lender may lend at most **Rs 50,000** to one borrower. A borrower may borrow at most **Rs 10 lakh** across platforms. Loans run at most **36 months**.
-- Defaults come out of your principal, interest is taxed at your slab rate, and losses are generally not deductible for an individual. The advertised rate is not what you keep.
+- Peer-to-peer (P2P) lending matches lenders with borrowers through a platform. An Indian NBFC-P2P is an intermediary, not a bank deposit or a guarantee of repayment.
+- The [RBI Master Direction dated 28 November 2025](https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934) is the current direction discussed here. It repeals the earlier directions.
+- The lender bears credit losses. The platform cannot lend on its own balance sheet or provide credit enhancement or a credit guarantee.
+- Limits include Rs 50 lakh aggregate lender exposure across platforms, Rs 50,000 from one lender to one borrower, Rs 10 lakh aggregate borrowing and a maximum 36-month maturity. Additional conditions apply above Rs 10 lakh of lender exposure.
+- Advertised interest is not your realised return: missed payments, recoveries, fees, timing and applicable tax all matter.
+
+**Scope checked:** this guide uses the cited RBI direction for the rules identified by paragraph below, and the RBI list index for registration checks. It does not verify individual platforms, current tax treatment or every obligation in the direction. Check the current text and your own agreements before acting.
 
 ## How it works
 
-```mermaid
-flowchart LR
-  L[Lender] -- money --> E1[Lender escrow at a bank]
-  E1 -- matched loans --> B[Borrowers]
-  B -- EMIs --> E2[Borrower escrow at a bank]
-  E2 -- principal and interest, minus fees --> L
-  P[NBFC-P2P platform] -. matches, services, collects .-> B
-  T[Bank trustee] -. operates escrow .-> E1
-  T -. operates escrow .-> E2
-```
+The platform brings a lender and borrower together for an unsecured loan. The RBI requires matching, lender approval and signed loan contracts before disbursement (paragraph 34). The borrower owes the lender under the agreement; the platform facilitates the transaction and servicing. Paragraph 22 prohibits the platform from taking deposits, lending on its own account, or guaranteeing credit, and makes the lender responsible for the entire loss of principal or interest. Only clean, unsecured loans are permitted.
 
-1. You register, finish KYC and move money to the lender escrow account, which a bank-appointed trustee runs.
-2. The platform matches your money to many small loans, or you choose loans yourself.
-3. Borrowers repay in EMIs into a borrower escrow account.
-4. The platform passes your share back, after its fees.
+Funds move through two separate escrow accounts operated by a bank-promoted trustee: one for lenders and one for borrowers. They are separate from the platform's own funds, but escrow does not insure loans. See paragraphs 37–38. Ask for the actual bank, trustee and account arrangements rather than assuming a marketing app is the licensed intermediary.
 
-The platform earns fees on loans it arranges and services. It must not bear credit risk itself, directly or indirectly. That keeps the platform from becoming a hidden bank, but it also means the platform's income depends on volume, not on how well your loans perform.
+## What the current direction requires
 
-## What the August 2024 amendment changed
+The 2025 direction sets the following rules. Read the current text rather than relying on old product descriptions.
 
-| Before (common practices) | After 16 August 2024 |
+| Topic | Rule or practical implication |
 | --- | --- |
-| Products sold as "fixed return" or "FD alternative" with a set tenure and rate | No promoting P2P as an investment product with tenure-linked assured minimum returns |
-| "Instant withdrawal" or liquidity options | No liquidity options; your money is out until borrowers repay |
-| Loss-cover pools or first-loss support | No credit enhancement or credit guarantee of any kind |
-| Funds left idle in escrow | Funds may not stay in escrow beyond T+1 (from 15 November 2024) |
-| Lender funds swapped between lenders | One lender's money may not be used to replace another's |
-| Fees linked to loan outcomes in unclear ways | Fees disclosed upfront; not contingent on repayment |
-| Limited disclosure | Platforms must publish portfolio performance, including the share of NPAs and their ageing |
-
-The overall effect: P2P lending is now plainly a credit product where the lender carries all the risk. The rules make that visible instead of hiding it behind marketing.
+| Return and loss claims | A platform cannot assure recovery or guarantee credit; the lender can lose the entire principal (paragraphs 22 and 46). RBI registration does not assure repayment (paragraph 50). |
+| Liquidity | A platform cannot provide liquidity by replacing one lender with another lender's funds (paragraph 22). Do not treat the loan as an on-demand deposit. |
+| Escrow | Funds must not remain in escrow beyond **T+1 bank working day**; the T+1 requirement took effect on 15 November 2024 (paragraph 38). It concerns movement through escrow, not a guarantee of borrower repayment or an early exit. |
+| Fees | Fees must be disclosed upfront as a fixed amount or proportion of principal and must not depend on repayment (paragraph 35). |
+| Disclosure | Paragraph 40 requires monthly disclosures including NPA and ageing information and lender principal and interest losses. |
 
 ## The caps, in one table
 
-| Limit | Amount |
-| --- | --- |
-| Lender's total exposure across all P2P platforms | Rs 50 lakh, consistent with net worth |
-| Net worth certificate needed | When lending exceeds Rs 10 lakh across platforms |
-| One lender to one borrower, across platforms | Rs 50,000 |
-| One borrower's total from all lenders, across platforms | Rs 10 lakh |
-| Longest loan tenure | 36 months |
+The following are cross-platform limits in paragraphs 26–29 of the direction. Exposure and eligibility should be assessed against the full rule, not just a single app balance.
 
-The Rs 50,000 per-borrower cap means a larger amount must spread over many borrowers. That reduces the damage from any single default. It does not protect you from many defaults at once in a downturn.
+| Limit | Amount or condition |
+| --- | --- |
+| Lender aggregate exposure across platforms | Up to Rs 50 lakh, consistent with net worth |
+| Lender exposure above Rs 10 lakh | Chartered accountant's certificate of net worth of at least Rs 50 lakh |
+| One lender to the same borrower | Rs 50,000 across platforms |
+| One borrower from all lenders | Rs 10 lakh across platforms |
+| Loan maturity | At most 36 months |
+
+The per-borrower cap limits a single exposure; it does not prevent correlated losses across many borrowers.
 
 ## The real return: what you keep
 
-Platforms show a gross rate. What you keep is that rate, minus fees, minus defaults, minus tax. A simplified yearly view:
+Gross contractual interest is only a starting point. The lender's result depends on interest actually collected, principal repaid, unrecovered principal, fees, timing and applicable tax. Principal repayments are a return of capital, not interest income. A forecast is not a realised result.
 
-| Case | Gross interest | Fees | Defaults (principal lost) | Before tax | After 30% slab tax (losses not deductible) |
-| --- | --- | --- | --- | --- | --- |
-| Good year | 12% | 1% | 3% | about 8.0% | about 4.7% |
-| Bad year | 12% | 1% | 6% | about 5.0% | about 1.7% |
-| Riskier pool in a bad year | 14% | 1% | 8% | about 5.0% | about 1.1% |
-
-Author's calculation: before tax = gross minus fees minus defaults. After tax = (gross minus fees) x 0.7, minus defaults, because tax falls on interest while the lost principal generally cannot be set off.
-
-For comparison, a bank FD at 7% for someone in the 30% slab keeps about 4.9% after tax, with DICGC cover up to Rs 5 lakh per depositor per bank. In the good-year case above, P2P barely beats the FD after tax while carrying far more risk. In the bad-year case it is well below.
-
-Three things make the real picture worse than the table:
-
-- **Defaults cluster.** In a downturn many borrowers miss payments at once, just when you may need cash.
-- **Recovery is slow and uncertain.** Collection on small unsecured loans is costly. Legal recovery often costs more than the loan.
-- **Your money is locked.** With liquidity options banned, there is no exit until borrowers repay.
+**Hypothetical, before tax:** lend Rs 10,000 for one year, with all cash flows occurring at year-end. Suppose Rs 9,600 of principal and Rs 1,000 of interest are collected, Rs 400 of principal is not recovered, and the lender pays Rs 100 in fees. The lender receives Rs 10,500 net: a Rs 500 gain, or 5% for this one-year example. If the Rs 400 is later recovered, the final result changes and the date of recovery matters. This example does not predict losses or returns.
 
 ### Four return lanes: keep them apart
 
-A P2P pitch often blends four different numbers into one "return":
-
-| Lane | What it is | Whose number |
+| Lane | Meaning | Limitation |
 | --- | --- | --- |
-| Contractual | The rate written in the borrower's loan agreement | The borrower's cost, not your return |
-| Realised | Your money-weighted return (XIRR) from your own dated cash flows | Yours, known only afterwards |
-| Model-estimated | A projection after assumed defaults, fees and tax | An estimate; check every assumption |
-| Speculative | A yield quoted with no stated assumptions | Not a return figure at all |
+| Contractual | Interest specified in the loan agreement | Not a promise that the borrower will pay |
+| Realised | Return calculated from your own dated cash flows | Known only as payments and recoveries occur |
+| Model-estimated | Forecast using assumed fees, defaults, timing and tax | Sensitive to assumptions; not an outcome |
+| Speculative | A quoted yield without a clear calculation | Cannot be compared reliably |
 
-A headline rate is a calculation run with defaults set to zero, recoveries arriving at once and tax ignored. Each of those settings can only move the real number down.
-
-**Author's calculation (fictional): what a recovery delay does.** You lend Rs 100 for a year at 12% with a 1% fee. Borrowers holding Rs 5 of it default; the rest repay in full (Rs 105.40 back after fees). Of the defaulted Rs 5, 40% (Rs 2) is recovered.
-
-| Case | Annual return |
-| --- | --- |
-| Headline rate | 12.00% |
-| Recovery of Rs 2 at year-end, before tax | 7.40% |
-| Same Rs 2 recovered two years later, before tax | 7.14% |
-| Delayed recovery, after tax at 31.2% on interest | 3.70% |
-
-A recovered rupee is not a preserved rupee: money that comes back years late lowers the money-weighted return. Write down your expectation for each lane before lending, then measure it against your actual cash-flow record, not the platform's marketing.
+For dated cash flows, a money-weighted calculation such as XIRR can account for when money leaves and returns. It is not a substitute for checking which cash flows, fees and recoveries are included.
 
 ## Reading a platform's numbers
 
-Platforms must publish portfolio performance. When you read it:
+Under paragraph 7, a loan is a non-performing asset (NPA) when interest or principal is overdue for **more than 90 days**. Paragraph 40 requires monthly NPA disclosures with ageing and lender losses. Check the reporting date, denominator and whether numbers cover the whole platform or a particular portfolio.
 
-- **NPA share.** A loan is usually treated as non-performing after 90 days overdue. Look at the share of loans by value that are NPAs, and how it changes over time.
-- **Ageing.** How much is 30, 60, 90 or 180+ days overdue? A rising early bucket warns of future NPAs.
-- **Vintage view.** Defaults show up over a loan's life. A young, fast-growing book can look healthy because its loans have not had time to fail.
-- **Write-offs and recoveries.** What share of defaulted money ever came back?
-- **Borrower mix.** Interest rates near the top of the range mean riskier borrowers.
-
-Treat any number that sounds like a promise with care. Under the rules, nobody may assure you a return.
+A **vintage** groups loans by origination period; comparing vintages at the same loan age is more informative than comparing a mature book with a young one. A current NPA is not necessarily a final loss: some money may be recovered later, while a loan not yet classified as an NPA can still default. Request actual recoveries and realised lender cash flows as well as headline delinquency. The [FCA's 2019 policy statement, paragraph 2.36](https://www.fca.org.uk/publication/policy/ps19-14.pdf), separately discusses default rates and actual returns in its UK context; it is not Indian law.
 
 ## Tax
 
-Interest from P2P lending is taxed as income at your slab rate in the year it accrues or is received, per your accounting method. TDS rules for platform payouts have changed over time and the Income-tax Act, 2025 renumbers TDS provisions, so check the Tax hub and the current rules before filing. Whether or not TDS is deducted, the full interest must be reported. For an individual lending as an investor, principal lost to defaults is generally not deductible from other income; treat losses as real losses when you compare returns.
+Tax depends on the applicable law and your circumstances, including the treatment and timing of interest, fees and losses. Do not assume a lost principal amount is automatically deductible or that it can never be deductible. Check current rules and obtain qualified tax advice for your facts; this guide does not verify a tax rate, withholding rule or deduction.
 
 ## Before you lend: a checklist
 
-1. **Confirm registration.** Check the RBI's list of NBFC-P2P companies on rbi.org.in. If a platform or app is not listed, it is not a regulated P2P platform. Some apps are only marketing partners of a registered platform; find out which company holds your loans.
-2. **Treat it as high-risk money.** Use only money you can leave locked for the loan term and can afford to lose in part.
-3. **Spread wide.** Many small loans across many borrowers, within the Rs 50,000 per-borrower cap.
-4. **Prefer shorter tenures** if you want flexibility; there is no exit button.
-5. **Ignore the headline rate.** Model returns after fees, a bad-year default rate and tax.
-6. **Read the fee schedule** and the escrow and trustee details.
-7. **Watch monthly.** If NPAs or late buckets rise sharply, stop adding money; existing loans run to term.
-8. **Complaints.** Start with the platform. For NBFCs, the RBI's Integrated Ombudsman Scheme accepts complaints through cms.rbi.org.in after the company's own process.
+1. **Confirm the legal entity.** Use the [RBI NBFC list index](https://www.rbi.org.in/scripts/BS_NBFCList.aspx), including the registered and cancelled lists, and match the company and registration details to the agreement. A brand or partner app name may differ.
+2. **Read the loan terms.** Identify the borrower, platform, fees, loan maturity and collection process.
+3. **Check the escrow arrangement.** Identify the trustee and accounts, and how unmatched funds and repayments are handled.
+4. **Measure concentration.** Consider borrowers, their common risks and all your platform exposures, not just the legal caps.
+5. **Examine losses over time.** Ask for mature vintages, overdue balances, recoveries and cash-flow-based returns; absence of data is not proof of safety.
+6. **Plan for delays and loss.** Do not rely on a promised early exit or guaranteed recovery.
+7. **Know the complaint route.** Complain to the platform first. Paragraphs 51–52 set out escalation to the RBI's Customer Education and Protection Department if the complaint is not resolved within a month; consult the direction for the applicable procedure.
 
 ## Flat rate, reducing balance and what fees do
 
-The rate on a P2P loan is the **borrower's** contractual rate, not a promised return to you. Read its basis first.
-
-**Author's calculation (illustrative).** A Rs 1,00,000 loan for 12 months, quoted at 18%:
-
-| Basis | Monthly instalment | Total interest | Effective annual rate |
-| --- | --- | --- | --- |
-| Reducing balance, 1.5% a month | about Rs 9,168 | about Rs 10,016 | about 19.6% (compounded) |
-| Flat 18% on the original amount | about Rs 9,833 | Rs 18,000 | about 31.7% (nominal, reducing-balance equivalent) |
-
-Under reducing balance, interest is charged only on what is still outstanding, so the interest share of each instalment falls over time. A flat rate charges interest on the full original amount for the whole term, which is why the same headline means a much higher real cost.
-
-Fees then cut the lender's return. If the platform keeps 1% of every instalment, the lender's effective annual return on the reducing-balance loan falls from about 19.6% to about **17.3%**, before any default. Realised returns must come from the platform's own cohort data, net of defaults and fees.
+A flat rate applies to original principal over the quoted period; a reducing-balance rate applies to principal still outstanding. The same stated percentage can therefore produce different borrower costs. Compare actual repayment schedules, not the percentages alone. Platform fees are separately disclosed and reduce what the lender receives; paragraph 35 requires them to be fixed upfront as an amount or proportion of principal, not contingent on repayment.
 
 ## What the NBFC-P2P licence does and does not mean
 
-The RBI licence regulates the **platform's conduct**: registration, escrow, caps, disclosure and the ban on guarantees. It does not make the platform your borrower. Your contract is with each individual borrower, so recovery after a default follows the loan agreement and collections, not a platform promise.
+Registration subjects the platform to the RBI's framework. It does not turn your loan into a bank deposit, insure the borrower or assure repayment. The direction explicitly says RBI registration does not convey a guarantee of loan repayment (paragraph 50).
 
-| Question | Bank fixed deposit | P2P loan through an NBFC-P2P |
-| --- | --- | --- |
-| Who owes you the money | The bank | The individual borrower |
-| What the regulator supervises | The bank's capital, solvency and conduct | The platform's conduct and marketplace |
-| Who bears credit risk | The bank | You |
-| Deposit insurance | DICGC cover up to Rs 5 lakh per depositor per bank | None; a P2P loan is not a deposit |
-| If the counterparty fails | Insured up to the limit | You recover only what collections bring in |
-
-**Author's calculation (fictional).** A lender spreads Rs 5,00,000 across 100 loans of Rs 5,000 at a 14% borrower rate.
-
-| Line | Amount |
+| Question | P2P loan through an NBFC-P2P |
 | --- | --- |
-| Gross interest (14%) | Rs 70,000 |
-| Platform fees (1%) | -Rs 5,000 |
-| Defaults: 4% of principal (Rs 20,000), 25% recovered | -Rs 15,000 |
-| **Net before tax** | **Rs 50,000 (10.0%)** |
-| Tax at 30% on interest after fees (Rs 65,000 x 30%) | -Rs 19,500 |
-| **Net after tax** | **Rs 30,500 (6.1%)** |
-| Real return after tax at 5% inflation, (1.061 / 1.05) - 1 | **about 1.0%** |
-
-A platform that advertises "assured" or "protected" returns is claiming something the RBI rules forbid. Treat that as a reason to walk away.
+| Who owes principal and interest? | The borrower under the loan agreement |
+| Who bears credit loss? | The lender |
+| Does a trustee escrow guarantee the loan? | No; its role is handling funds under the prescribed arrangement |
+| What if servicing is interrupted? | Check the continuity and third-party servicing arrangements; collection and recovery are not guaranteed. Paragraphs 56 and 58 address continuity and servicing arrangements. |
 
 ## India and the world
 
-The UK built the largest early P2P market and has regulated it under the FCA since 2014. The FCA later restricted marketing to everyday investors and required appropriateness checks, after some platforms failed and others shut their retail lending. In the US, consumer P2P notes are treated as securities and registered with the SEC, and the big early platforms largely moved away from retail lenders. India's path is similar in spirit: tight caps, no guarantees, no liquidity promises, and a clear statement that the lender bears the risk.
+The UK also regulates P2P lending, but its legal framework differs from India's. The [FCA's 2019 policy statement](https://www.fca.org.uk/publication/policy/ps19-14.pdf), sections 1–2, discusses borrower default, illiquidity and platform failure and says P2P investments are not protected like FSCS-covered savings. Do not import UK protections or rules into an Indian loan.
 
 ## Summary
 
-- The platform is regulated; the loan is not protected.
-- No assured returns, no liquidity, no guarantees, by rule since August 2024.
-- After defaults and tax, real returns can be close to or below an FD.
-- If you lend at all, keep it small, spread it wide and watch the platform's NPA data.
+An NBFC-P2P facilitates unsecured loans; it does not guarantee them. Read the 2025 direction and your contract, check registration, understand the caps and bank-working-day escrow rule, and measure returns after actual losses, fees and applicable tax.
 
-Before choosing a platform, work through [Checking a P2P lending platform before you lend](p2p-platform-checks-before-lending-india.md), which covers registration, partner apps and how to read NPA data.
-
-Related: [Gold investment options in India](../gold/gold-investment-options-india.md) and the [mutual funds guide](../../mutual-funds/fund-categories/mutual-funds-india-guide.md).
+**Series:** Previous: [P2P lending history and models](p2p-lending-history-models.md). Next: [P2P loan lifecycle and escrow](p2p-loan-lifecycle-escrow.md). For due diligence, see [Checking a P2P lending platform before you lend](p2p-platform-checks-before-lending-india.md). Each guide can be read independently.
 
 ## Sources
 
-- RBI notification of 16 August 2024 amending the NBFC-P2P directions.
-- RBI Master Direction, Non-Banking Financial Company, Peer to Peer Lending Platform.
-- RBI Complaint Management System (cms.rbi.org.in) and the list of registered NBFC-P2Ps on rbi.org.in.
-- Income Tax Department for current TDS and income rules.
-- FCA and SEC for UK and US comparisons.
+- [RBI Master Direction – Non-Banking Financial Company – Peer to Peer Lending Platform, 28 November 2025](https://rbi.org.in/SCRIPTS/BS_ViewMasDirections.aspx?id=12934), especially paragraphs 7, 22–24, 26–29, 34–35, 37–40, 46, 50–52, 56, 58 and 79.
+- [RBI lists of NBFCs](https://www.rbi.org.in/scripts/BS_NBFCList.aspx), index linking registered and cancelled entities. Check the legal entity and the latest available list.
+- [FCA policy statement PS19/14](https://www.fca.org.uk/publication/policy/ps19-14.pdf), sections 1–2, for the UK comparison only.
 
-Last checked on 11 December 2026.
+Source scope checked on 31 December 2026; no individual platform or tax position was verified.

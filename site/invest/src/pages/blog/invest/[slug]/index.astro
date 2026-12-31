@@ -4,12 +4,13 @@ import PostPage from '~/layouts/PostPage.astro';
 import { getAllPosts, getPostBySlug } from '~/lib/content';
 import { categoryListing } from '~/lib/listing';
 import { CATEGORIES } from '~/lib/taxonomy';
+import { isP2p } from '~/lib/routes';
 
 // One flat segment serves posts (/<post-slug>/) and category listings (/<category>/).
 // lib/content.ts fails the build if a post slug collides with a category slug.
 export function getStaticPaths() {
   return [
-    ...getAllPosts().map((p) => ({ params: { slug: p.slug } })),
+    ...getAllPosts().filter((p) => !isP2p(p)).map((p) => ({ params: { slug: p.slug } })),
     ...CATEGORIES.map((c) => ({ params: { slug: c.slug } })),
   ];
 }

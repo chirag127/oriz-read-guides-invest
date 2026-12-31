@@ -2,11 +2,11 @@
 import { Badge, badgeVariants, Card, CardContent, cn } from '@chirag127/oriz-ui';
 import Breadcrumbs from '@chirag127/oriz-astro/Breadcrumbs.astro';
 import { MDX_COMPONENTS } from '~/components/mdx/components';
-import { getRelatedPosts, type PostRecord } from '~/lib/content';
+import { getP2pSeries, getRelatedPosts, type PostRecord } from '~/lib/content';
 import { articleLd, breadcrumbLd, faqLd } from '~/lib/jsonld';
 import { ROOT_CRUMBS } from '~/lib/listing';
 import { loadPostModule } from '~/lib/post-modules';
-import { categoryHref, postHref, subcategoryHref, withBase } from '~/lib/routes';
+import { categoryHref, isP2p, postHref, subcategoryHref } from '~/lib/routes';
 import { hubAbsoluteUrl, SITE } from '~/lib/seo';
 import { getCategory, getSubcategory } from '~/lib/taxonomy';
 import BaseLayout from './BaseLayout.astro';
@@ -19,13 +19,17 @@ const category = getCategory(post.category);
 const sub = getSubcategory(post.category, post.subcategory);
 const { Content, frontmatter, getHeadings } = await loadPostModule(post.filePath);
 const related = getRelatedPosts(post, 3);
+const series = getP2pSeries(post);
+const seriesIndex = series.findIndex(p => p.slug === post.slug);
+const previous = series[seriesIndex - 1];
+const next = series[seriesIndex + 1];
 const crumbs = [
-  ...ROOT_CRUMBS,
-  ...(category ? [{ label: category.shortTitle, href: withBase(categoryHref(category.slug)) }] : []),
-  ...(category && sub ? [{ label: sub.title, href: withBase(subcategoryHref(category.slug, sub.slug)) }] : []),
-  { label: post.title, href: withBase(postHref(post.slug)) },
+  ...(isP2p(post) ? [{ label: 'Oriz', href: '/' }, { label: 'Guides', href: '/guides/' }, { label: 'Invest', href: '/guides/invest/' }] : ROOT_CRUMBS),
+  ...(!isP2p(post) && category ? [{ label: category.shortTitle, href: categoryHref(category.slug) }] : []),
+  ...(category && sub ? [{ label: sub.title, href: subcategoryHref(category.slug, sub.slug) }] : []),
+  { label: post.title, href: postHref(post) },
 ];
-const url = hubAbsoluteUrl(postHref(post.slug));
+const url = hubAbsoluteUrl(postHref(post));
 const jsonLd = [
   articleLd({ headline: post.title, description: post.description, url, datePublished: post.published, dateModified: post.updated, authorName: post.author, image: hubAbsoluteUrl(SITE.defaultOgImage) }),
   breadcrumbLd(crumbs.map((c) => ({ name: c.label, url: c.href.startsWith('http') ? c.href : new URL(c.href, 'https://oriz.in').href }))),
@@ -35,7 +39,7 @@ const headings = getHeadings().filter((h) => h.depth >= 2 && h.depth <= 4);
 const toc = headings.filter((h) => h.depth === 2).map((h) => ({ id: h.slug, label: h.text }));
 const checklist = Array.isArray(frontmatter?.checklist) ? (frontmatter.checklist as string[]) : [];
 const checklistTitle = typeof frontmatter?.checklistTitle === 'string' ? frontmatter.checklistTitle : undefined;
-const relatedLinks = related.map((r) => ({ title: r.title, href: withBase(postHref(r.slug)), description: r.description }));
+const relatedLinks = related.map((r) => ({ title: r.title, href: postHref(r), description: r.description }));
 ---
 <BaseLayout title={post.title} description={post.description} jsonLd={jsonLd} toc={toc} summary={post.tldr} summaryTitle="TL;DR" checklist={checklist} checklistTitle={checklistTitle} sources={post.sources} related={relatedLinks}>
   <article data-pagefind-body class="min-w-0 max-w-4xl">
@@ -43,8 +47,8 @@ const relatedLinks = related.map((r) => ({ title: r.title, href: withBase(postHr
     <header class="space-y-3">
       <div class="flex flex-wrap items-center gap-2 text-sm">
         {post.type === 'pillar' && <Badge>Pillar guide</Badge>}
-        {category && <a href={withBase(categoryHref(category.slug))} class={cn(badgeVariants({ variant: 'secondary' }), 'hover:underline')}>{category.shortTitle}</a>}
-        {category && sub && <a href={withBase(subcategoryHref(category.slug, sub.slug))} class="text-muted-foreground hover:underline">{sub.title}</a>}
+        {category && <a href={categoryHref(category.slug)} class={cn(badgeVariants({ variant: 'secondary' }), 'hover:underline')}>{category.shortTitle}</a>}
+        {category && sub && <a href={subcategoryHref(category.slug, sub.slug)} class="text-muted-foreground hover:underline">{sub.title}</a>}
       </div>
       <h1 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl" data-pagefind-meta="title">{post.title}</h1>
       <p class="text-lg text-muted-foreground">{post.description}</p>
@@ -63,6 +67,7 @@ const relatedLinks = related.map((r) => ({ title: r.title, href: withBase(postHr
     <div class="oriz-reading prose prose-neutral dark:prose-invert prose-headings:scroll-mt-4 prose-a:underline-offset-4">
       <Content components={MDX_COMPONENTS} />
     </div>
+    {series.length > 0 && <nav aria-label="Series navigation" data-pagefind-ignore="all" class="my-8 space-y-3"><h2>{post.series!.title}</h2><a href="/guides/invest/p2p/">All articles in this series</a><div class="flex justify-between gap-4">{previous && <a rel="prev" href={postHref(previous)}>Previous: {previous.title}</a>}{next && <a rel="next" href={postHref(next)}>Next: {next.title}</a>}</div></nav>}
     {post.ymyl && (
       <aside data-pagefind-ignore="all" class="mt-10">
         <Card size="sm">

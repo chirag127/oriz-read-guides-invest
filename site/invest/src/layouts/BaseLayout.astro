@@ -2,7 +2,7 @@
 import '~/styles/global.css';
 import GuideLayout from '@chirag127/oriz-astro/GuideLayout.astro';
 import InvestSidebar from '~/components/InvestSidebar.astro';
-import { withBase } from '~/lib/routes';
+import { blogHref } from '~/lib/routes';
 import { SITE } from '~/lib/seo';
 import { TOOL_LIST } from '~/lib/tools';
 
@@ -22,15 +22,17 @@ interface Props {
 const { title, description = SITE.description, noindex = false, jsonLd = [], toc = [] } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
 const nav = [
-  { label: 'Guides', href: withBase('/posts/') },
-  { label: 'Glossary', href: withBase('/glossary/') },
+  { label: 'Guides', href: '/guides/invest/' },
+  { label: 'Blog', href: blogHref('/posts/') },
+  { label: 'Search', href: blogHref('/search/') },
+  { label: 'Glossary', href: blogHref('/glossary/') },
 ];
 const more = [
   { label: 'All Oriz blogs', href: 'https://oriz.in/blog/' },
-  { label: 'Third-party software notices', href: withBase('/THIRD_PARTY_NOTICES.txt') },
+  { label: 'Third-party software notices', href: blogHref('/THIRD_PARTY_NOTICES.txt') },
   { label: 'Source code (MIT)', href: 'https://github.com/chirag127/oriz-blog-invest' },
 ];
-const ogImage = new URL(withBase(`/${SITE.defaultOgImage}`), Astro.site ?? SITE.url).href;
+const ogImage = new URL(SITE.defaultOgImage, Astro.site ?? SITE.url).href;
 const guide = {
   summary: Astro.props.summary,
   summaryTitle: Astro.props.summaryTitle,
@@ -61,11 +63,11 @@ const guide = {
     sourceHref: 'https://github.com/chirag127',
     copyright: `© ${new Date().getFullYear()} Oriz by Chirag Singhal. Open source under `,
   }}
-  homeHref={withBase('/')}
+  homeHref={blogHref('/')}
   badge="INV"
   section="Invest"
   nav={nav}
-  search={{ bundlePath: withBase('/pagefind/') }}
+  search={{ bundlePath: blogHref('/pagefind/') }}
   menu={TOOL_LIST}
   blurb="Plain-language investing and personal finance guides for India, with global comparisons. Education only: no tips, no paid rankings."
   sectionTitle="Invest"
@@ -76,7 +78,7 @@ const guide = {
   credit="Not investment advice. The author is not a SEBI-registered investment adviser. Checklist progress is stored in this browser across visits. Uncheck items to reset them, or clear this site's browser data to remove it."
   {...guide}
 >
-  <link slot="head" rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+  <link slot="head" rel="icon" type="image/svg+xml" href={blogHref('/favicon.svg')} />
   <meta slot="head" property="og:image" content={ogImage} />
   <meta slot="head" property="og:locale" content={SITE.locale} />
   <meta slot="head" name="twitter:card" content="summary" />

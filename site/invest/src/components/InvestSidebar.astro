@@ -1,7 +1,7 @@
 ---
 import { Button } from '@chirag127/oriz-ui';
 import { getCategoryCounts, getSubcategoryCounts } from '~/lib/content';
-import { withBase } from '~/lib/routes';
+import { blogHref, subcategoryHref } from '~/lib/routes';
 import { CATEGORIES } from '~/lib/taxonomy';
 
 interface Props {
@@ -29,9 +29,9 @@ const here = (href: string) => path === href;
     </nav>
   )}
   <nav aria-label="Categories">
-    <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={withBase('/')} class="hover:underline">Invest home</a> · <a href={withBase('/posts/')} class="hover:underline">All posts</a></p>
+    <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={blogHref('/')} class="hover:underline">Invest home</a> · <a href={blogHref('/posts/')} class="hover:underline">All posts</a></p>
     {CATEGORIES.map((c) => {
-      const href = withBase(`/${c.slug}/`);
+      const href = blogHref(`/${c.slug}/`);
       const open = path.startsWith(href);
       return (
         <details class="group mb-1" open={open}>
@@ -39,7 +39,7 @@ const here = (href: string) => path === href;
           <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
             <li><a href={href} aria-current={here(href) ? 'page' : undefined} class:list={['block min-h-11 rounded-md px-3 py-2 text-sm text-foreground hover:bg-muted lg:min-h-9 lg:py-1.5', here(href) && 'bg-muted font-medium']}>All {c.shortTitle}</a></li>
             {c.subcategories.map((s) => {
-              const sh = withBase(`/${c.slug}/${s.slug}/`);
+              const sh = subcategoryHref(c.slug, s.slug);
               const n = subCounts.get(`${c.slug}/${s.slug}`) ?? 0;
               return (<li><a href={sh} aria-current={here(sh) ? 'page' : undefined} class:list={['block min-h-11 rounded-md px-3 py-2 text-sm text-foreground hover:bg-muted lg:min-h-9 lg:py-1.5', here(sh) && 'bg-muted font-medium']}>{s.title}{n > 0 && <span class="text-muted-foreground"> ({n})</span>}</a></li>);
             })}
@@ -47,7 +47,7 @@ const here = (href: string) => path === href;
         </details>
       );
     })}
-    <p class="mt-3 px-2 text-sm"><a href={withBase('/glossary/')} class="hover:underline">Glossary</a></p>
+    <p class="mt-3 px-2 text-sm"><a href={blogHref('/glossary/')} class="hover:underline">Glossary</a></p>
   </nav>
 </aside>
 <script is:inline>

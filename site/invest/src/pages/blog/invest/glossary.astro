@@ -4,12 +4,12 @@ import Breadcrumbs from '@chirag127/oriz-astro/Breadcrumbs.astro';
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import { GLOSSARY } from '~/lib/glossary';
 import { ROOT_CRUMBS } from '~/lib/listing';
-import { withBase } from '~/lib/routes';
+import { blogHref } from '~/lib/routes';
 
 const entries = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
 ---
 <BaseLayout title="Investing glossary" description="Plain-language definitions of the investing and personal finance terms used in Oriz Invest guides.">
-  <Breadcrumbs items={[...ROOT_CRUMBS, { label: 'Glossary', href: withBase('/glossary/') }]} />
+  <Breadcrumbs items={[...ROOT_CRUMBS, { label: 'Glossary', href: blogHref('/glossary/') }]} />
   <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Investing glossary</h1>
   <p class="mt-2 text-lg text-muted-foreground">The first use of each term in a post opens a short definition. This page lists them all.</p>
   <dl class="mt-6 divide-y rounded-lg border bg-card">

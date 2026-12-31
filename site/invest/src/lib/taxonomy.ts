@@ -13,7 +13,6 @@ export interface CategoryDef {
 }
 
 export const HUB_SLUG = 'invest';
-export const BASE_PATH = '/blog/invest';
 export const POSTS_PER_PAGE = 12;
 
 export const CATEGORIES: readonly CategoryDef[] = [

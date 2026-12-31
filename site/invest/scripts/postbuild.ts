@@ -27,14 +27,14 @@ if (bad.length > 0) {
   process.exit(1);
 }
 
-// Pagefind indexes the built HTML. Its bundle lands in dist/pagefind/ (served at /blog/invest/pagefind/).
+// Index native canonical URLs; serve the bundle from its owned namespace.
 const pagefindBin = resolve(
   process.cwd(),
   'node_modules',
   '.bin',
   process.platform === 'win32' ? 'pagefind.cmd' : 'pagefind',
 );
-execFileSync(pagefindBin, ['--site', 'dist', '--output-subdir', 'pagefind'], {
+execFileSync(pagefindBin, ['--site', 'dist', '--output-subdir', 'blog/invest/pagefind'], {
   stdio: 'inherit',
   shell: process.platform === 'win32',
 });
